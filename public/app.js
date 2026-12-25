@@ -80,7 +80,7 @@ function render() {
   for (const q of puzzle.entries) {
     q.li.classList.toggle('on', q === e);
     q.li.classList.toggle('cross', q === x);
-    q.li.classList.toggle('full', q.cells.every((c) => st.v[c]));
+    q.li.classList.toggle('full', q.cells.every((c) => st.v[c] === solution[c]));
   }
   for (const q of [e, x]) { const ol = q?.li.parentElement; if (ol && ol.scrollHeight > ol.clientHeight + 2) { const t = q.li.offsetTop - ol.offsetTop, h = q.li.offsetHeight; if (t < ol.scrollTop) ol.scrollTop = t; else if (t + h > ol.scrollTop + ol.clientHeight) ol.scrollTop = t + h - ol.clientHeight; } }
   const b = document.createElement('b'); b.textContent = `${e.num} ${e.dir}`;
