@@ -85,6 +85,7 @@ function render() {
   for (const q of [e, x]) { const ol = q?.li.parentElement; if (ol && ol.scrollHeight > ol.clientHeight + 2) { const t = q.li.offsetTop - ol.offsetTop, h = q.li.offsetHeight; if (t < ol.scrollTop) ol.scrollTop = t; else if (t + h > ol.scrollTop + ol.clientHeight) ol.scrollTop = t + h - ol.clientHeight; } }
   const b = document.createElement('b'); b.textContent = `${e.num} ${e.dir}`;
   $('#current').replaceChildren(b, `${e.clue} (${e.answer.length})`);
+  $('#current').classList.toggle('full', e.li.classList.contains('full'));
   tick(0);
 }
 
