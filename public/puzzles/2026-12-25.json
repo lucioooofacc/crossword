@@ -6,399 +6,399 @@
    "num": 1,
    "dir": "across",
    "row": 0,
-   "col": 1,
-   "answer": "SAT",
-   "kind": "verb",
-   "clue": "Past tense and participle of \"sit\""
+   "col": 0,
+   "answer": "PLANT",
+   "kind": "definition",
+   "clue": "Living organism lacking the power of locomotion"
   },
   {
-   "num": 4,
+   "num": 6,
    "dir": "across",
    "row": 0,
-   "col": 6,
-   "answer": "AWOL",
-   "kind": "definition",
-   "clue": "Absent without permission"
-  },
-  {
-   "num": 8,
-   "dir": "across",
-   "row": 1,
-   "col": 0,
-   "answer": "FAIR",
-   "kind": "opposite",
-   "clue": "Opposite of \"unfair\""
+   "col": 7,
+   "answer": "HAS",
+   "kind": "verb",
+   "clue": "\"She ___ a dog\" (have)"
   },
   {
    "num": 9,
    "dir": "across",
    "row": 1,
+   "col": 0,
+   "answer": "EERIE",
+   "kind": "definition",
+   "clue": "Suggestive of the supernatural"
+  },
+  {
+   "num": 10,
+   "dir": "across",
+   "row": 1,
    "col": 6,
-   "answer": "GATES",
-   "kind": "plural",
-   "clue": "Movable barrier in a fence or wall (plural)"
+   "answer": "BACH",
+   "kind": "culture",
+   "clue": "Brandenburg Concertos composer"
   },
   {
    "num": 11,
    "dir": "across",
    "row": 2,
    "col": 0,
-   "answer": "UNDO",
+   "answer": "PIECE",
    "kind": "phrase",
-   "clue": "\"I wish I could ___ my actions\""
+   "clue": "\"She bought a lovely ___ of china\""
   },
   {
    "num": 12,
    "dir": "across",
    "row": 2,
-   "col": 5,
-   "answer": "PORTAL",
-   "kind": "definition",
-   "clue": "Grand and imposing entrance"
+   "col": 6,
+   "answer": "AZTEC",
+   "kind": "culture",
+   "clue": "Of the empire conquered by Cortés"
   },
   {
-   "num": 13,
+   "num": 14,
    "dir": "across",
    "row": 3,
-   "col": 0,
-   "answer": "RESUME",
+   "col": 1,
+   "answer": "ASK",
    "kind": "definition",
-   "clue": "To take up or begin anew"
+   "clue": "To make a request or demand for something to somebody"
   },
   {
    "num": 15,
    "dir": "across",
    "row": 3,
-   "col": 7,
-   "answer": "MADE",
-   "kind": "phrase",
-   "clue": "\"A neatly ___ bed\""
+   "col": 6,
+   "answer": "NEILL",
+   "kind": "news",
+   "clue": "Sam ___, New Zealand actor (1947–2026)",
+   "url": "https://en.wikipedia.org/wiki/Sam_Neill"
   },
   {
    "num": 16,
    "dir": "across",
    "row": 4,
    "col": 3,
-   "answer": "PUGH",
-   "kind": "news",
-   "clue": "Florence ___, English actress (born 1996)",
-   "url": "https://en.wikipedia.org/wiki/Florence_Pugh"
-  },
-  {
-   "num": 18,
-   "dir": "across",
-   "row": 4,
-   "col": 8,
-   "answer": "WED",
-   "kind": "definition",
-   "clue": "To take in marriage"
+   "answer": "IRON",
+   "kind": "culture",
+   "clue": "Metal with the symbol Fe"
   },
   {
    "num": 19,
    "dir": "across",
-   "row": 5,
-   "col": 1,
-   "answer": "ARES",
+   "row": 4,
+   "col": 8,
+   "answer": "NBA",
    "kind": "culture",
-   "clue": "Greek god of war"
+   "clue": "US basketball league (abbr.)"
   },
   {
-   "num": 21,
+   "num": 20,
    "dir": "across",
    "row": 5,
-   "col": 6,
-   "answer": "AFAR",
-   "kind": "definition",
-   "clue": "At or from or to a great distance"
+   "col": 0,
+   "answer": "AGE",
+   "kind": "phrase",
+   "clue": "\"It was replaced because of its ___\""
   },
   {
    "num": 23,
    "dir": "across",
-   "row": 6,
-   "col": 0,
-   "answer": "EVE",
-   "kind": "phrase",
-   "clue": "\"He always arrives on the ___ of her departure\""
+   "row": 5,
+   "col": 4,
+   "answer": "AWE",
+   "kind": "definition",
+   "clue": "Overwhelming feeling of wonder or admiration"
   },
   {
    "num": 24,
    "dir": "across",
+   "row": 5,
+   "col": 8,
+   "answer": "GYM",
+   "kind": "definition",
+   "clue": "Athletic facility equipped for sports or physical training"
+  },
+  {
+   "num": 25,
+   "dir": "across",
    "row": 6,
-   "col": 4,
-   "answer": "TRUE",
-   "kind": "opposite",
-   "clue": "Opposite of \"false\""
+   "col": 0,
+   "answer": "RUN",
+   "kind": "phrase",
+   "clue": "\"Don't ___--you'll be out of breath\""
   },
   {
    "num": 26,
    "dir": "across",
-   "row": 7,
-   "col": 0,
-   "answer": "LAMP",
+   "row": 6,
+   "col": 4,
+   "answer": "MERE",
    "kind": "definition",
-   "clue": "Artificial source of visible illumination"
+   "clue": "Being nothing more than specified"
   },
   {
    "num": 28,
    "dir": "across",
    "row": 7,
-   "col": 5,
-   "answer": "ALASKA",
-   "kind": "culture",
-   "clue": "Largest US state"
+   "col": 0,
+   "answer": "SITES",
+   "kind": "plural",
+   "clue": "Piece of land on which something is located (plural)"
   },
   {
-   "num": 32,
+   "num": 30,
+   "dir": "across",
+   "row": 7,
+   "col": 7,
+   "answer": "ELK",
+   "kind": "definition",
+   "clue": "Large northern deer with enormous flattened antlers in the male"
+  },
+  {
+   "num": 33,
    "dir": "across",
    "row": 8,
    "col": 0,
-   "answer": "STOLEN",
-   "kind": "verb",
-   "clue": "Past participle of \"steal\""
+   "answer": "ELITE",
+   "kind": "culture",
+   "clue": "Spanish Netflix series set at Las Encinas school"
   },
   {
    "num": 34,
    "dir": "across",
    "row": 8,
-   "col": 7,
-   "answer": "RANI",
-   "kind": "definition",
-   "clue": "Hindu princess or the wife of a raja"
-  },
-  {
-   "num": 35,
-   "dir": "across",
-   "row": 9,
-   "col": 0,
-   "answer": "EATEN",
-   "kind": "verb",
-   "clue": "Past participle of \"eat\""
+   "col": 6,
+   "answer": "AVOID",
+   "kind": "opposite",
+   "clue": "Opposite of \"confront\""
   },
   {
    "num": 36,
    "dir": "across",
    "row": 9,
-   "col": 7,
-   "answer": "EVER",
-   "kind": "phrase",
-   "clue": "\"Did you ___ smoke?\""
+   "col": 1,
+   "answer": "TROY",
+   "kind": "culture",
+   "clue": "City of the wooden horse"
   },
   {
    "num": 37,
    "dir": "across",
-   "row": 10,
-   "col": 1,
-   "answer": "READ",
+   "row": 9,
+   "col": 6,
+   "answer": "READY",
    "kind": "phrase",
-   "clue": "\"Have you ___ Salman Rushdie?\""
+   "clue": "\"She is ___ to resign\""
   },
   {
    "num": 38,
    "dir": "across",
    "row": 10,
-   "col": 7,
-   "answer": "DEW",
-   "kind": "phrase",
-   "clue": "\"In the morning the grass was wet with ___\""
+   "col": 1,
+   "answer": "YEN",
+   "kind": "culture",
+   "clue": "Currency of Japan"
+  },
+  {
+   "num": 39,
+   "dir": "across",
+   "row": 10,
+   "col": 6,
+   "answer": "TENSE",
+   "kind": "definition",
+   "clue": "Grammatical category of verbs used to express distinctions of time"
   },
   {
    "num": 1,
    "dir": "down",
    "row": 0,
-   "col": 1,
-   "answer": "SANE",
-   "kind": "opposite",
-   "clue": "Opposite of \"insane\""
+   "col": 0,
+   "answer": "PEP",
+   "kind": "synonym",
+   "clue": "Synonym of \"ginger\""
   },
   {
    "num": 2,
    "dir": "down",
    "row": 0,
-   "col": 2,
-   "answer": "AIDS",
-   "kind": "verb",
-   "clue": "He, she or it ___ (aid)"
+   "col": 1,
+   "answer": "LEIA",
+   "kind": "culture",
+   "clue": "Star Wars princess"
   },
   {
    "num": 3,
    "dir": "down",
    "row": 0,
-   "col": 3,
-   "answer": "TROUPE",
-   "kind": "synonym",
-   "clue": "Synonym of \"company\""
+   "col": 2,
+   "answer": "ARES",
+   "kind": "culture",
+   "clue": "Greek god of war"
   },
   {
    "num": 4,
    "dir": "down",
    "row": 0,
-   "col": 6,
-   "answer": "AGO",
-   "kind": "definition",
-   "clue": "In the past"
+   "col": 3,
+   "answer": "NICKI",
+   "kind": "culture",
+   "clue": "Super Bass rapper ___ Minaj"
   },
   {
    "num": 5,
    "dir": "down",
    "row": 0,
-   "col": 7,
-   "answer": "WARM",
-   "kind": "opposite",
-   "clue": "Opposite of \"cool\""
+   "col": 4,
+   "answer": "TEE",
+   "kind": "phrase",
+   "clue": "\"They were waiting on the first ___\""
   },
   {
    "num": 6,
    "dir": "down",
    "row": 0,
-   "col": 8,
-   "answer": "OTTAWA",
-   "kind": "culture",
-   "clue": "Capital of Canada"
+   "col": 7,
+   "answer": "HAZE",
+   "kind": "definition",
+   "clue": "Atmospheric moisture or dust or smoke that causes reduced visibility"
   },
   {
    "num": 7,
    "dir": "down",
    "row": 0,
-   "col": 9,
-   "answer": "LEADER",
-   "kind": "definition",
-   "clue": "Person who rules or guides or inspires others"
+   "col": 8,
+   "answer": "ACTING",
+   "kind": "verb",
+   "clue": "Present participle of \"act\""
   },
   {
    "num": 8,
    "dir": "down",
-   "row": 1,
-   "col": 0,
-   "answer": "FUR",
-   "kind": "definition",
-   "clue": "Dressed hairy coat of a mammal"
+   "row": 0,
+   "col": 9,
+   "answer": "SHELBY",
+   "kind": "culture",
+   "clue": "Peaky Blinders boss Tommy"
   },
   {
    "num": 10,
    "dir": "down",
    "row": 1,
-   "col": 10,
-   "answer": "SLED",
+   "col": 6,
+   "answer": "BANNER",
    "kind": "definition",
-   "clue": "Vehicle mounted on runners and pulled by horses or dogs"
+   "clue": "Long strip of cloth or paper used for decoration or advertising"
   },
   {
-   "num": 12,
+   "num": 13,
    "dir": "down",
    "row": 2,
-   "col": 5,
-   "answer": "PEG",
+   "col": 10,
+   "answer": "CLAM",
    "kind": "definition",
-   "clue": "Wooden pin pushed or driven into a surface"
-  },
-  {
-   "num": 14,
-   "dir": "down",
-   "row": 3,
-   "col": 4,
-   "answer": "MUST",
-   "kind": "grammar",
-   "clue": "Modal verb of obligation"
+   "clue": "Burrowing marine mollusk living on sand or mud"
   },
   {
    "num": 17,
    "dir": "down",
    "row": 4,
-   "col": 6,
-   "answer": "HAUL",
-   "kind": "phrase",
-   "clue": "\"___ stones from the quarry in a truck\""
+   "col": 4,
+   "answer": "RAMSEY",
+   "kind": "news",
+   "clue": "Killing of JonBenét ___, 1996 unsolved murder in Boulder, Colorado, US",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
   },
   {
-   "num": 19,
+   "num": 18,
    "dir": "down",
-   "row": 5,
-   "col": 1,
-   "answer": "AVATAR",
-   "kind": "culture",
-   "clue": "James Cameron film set on Pandora"
+   "row": 4,
+   "col": 5,
+   "answer": "OWE",
+   "kind": "definition",
+   "clue": "To be obliged to pay or repay"
   },
   {
    "num": 20,
    "dir": "down",
    "row": 5,
-   "col": 2,
-   "answer": "REMOTE",
+   "col": 0,
+   "answer": "ARSE",
    "kind": "synonym",
-   "clue": "Synonym of \"distant\""
+   "clue": "Butt or bum"
+  },
+  {
+   "num": 21,
+   "dir": "down",
+   "row": 5,
+   "col": 1,
+   "answer": "GUILTY",
+   "kind": "opposite",
+   "clue": "Opposite of \"innocent\""
   },
   {
    "num": 22,
    "dir": "down",
    "row": 5,
-   "col": 7,
-   "answer": "FEARED",
-   "kind": "verb",
-   "clue": "Past tense of \"fear\""
-  },
-  {
-   "num": 23,
-   "dir": "down",
-   "row": 6,
-   "col": 0,
-   "answer": "ELSE",
-   "kind": "grammar",
-   "clue": "\"Anything ___?\" asked the waiter"
-  },
-  {
-   "num": 25,
-   "dir": "down",
-   "row": 6,
-   "col": 5,
-   "answer": "RAN",
-   "kind": "verb",
-   "clue": "Past tense of \"run\""
+   "col": 2,
+   "answer": "ENTIRE",
+   "kind": "synonym",
+   "clue": "Full or total"
   },
   {
    "num": 27,
    "dir": "down",
-   "row": 7,
-   "col": 3,
-   "answer": "PLEA",
-   "kind": "definition",
-   "clue": "Humble request for help from someone in authority"
+   "row": 6,
+   "col": 7,
+   "answer": "EEVEE",
+   "kind": "culture",
+   "clue": "Pokémon with eight possible evolutions"
   },
   {
    "num": 29,
    "dir": "down",
    "row": 7,
-   "col": 8,
-   "answer": "SAVE",
-   "kind": "synonym",
-   "clue": "Synonym of \"relieve\""
-  },
-  {
-   "num": 30,
-   "dir": "down",
-   "row": 7,
-   "col": 9,
-   "answer": "KNEW",
-   "kind": "verb",
-   "clue": "Past tense of \"know\""
+   "col": 3,
+   "answer": "ETON",
+   "kind": "culture",
+   "clue": "Boys' school where Prince William studied"
   },
   {
    "num": 31,
    "dir": "down",
    "row": 7,
-   "col": 10,
-   "answer": "AIR",
+   "col": 8,
+   "answer": "LOAN",
    "kind": "definition",
-   "clue": "Region above the ground"
+   "clue": "Temporary provision of money"
   },
   {
-   "num": 33,
+   "num": 32,
+   "dir": "down",
+   "row": 7,
+   "col": 9,
+   "answer": "KIDS",
+   "kind": "plural",
+   "clue": "Young person of either sex (plural)"
+  },
+  {
+   "num": 34,
    "dir": "down",
    "row": 8,
-   "col": 4,
-   "answer": "END",
-   "kind": "news",
-   "clue": "Worlds ___, 2026 All Elite Wrestling pay-per-view event",
-   "url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)"
+   "col": 6,
+   "answer": "ART",
+   "kind": "definition",
+   "clue": "Products of human creativity"
+  },
+  {
+   "num": 35,
+   "dir": "down",
+   "row": 8,
+   "col": 10,
+   "answer": "DYE",
+   "kind": "phrase",
+   "clue": "\"Please ___ these shoes\""
   }
  ]
 }

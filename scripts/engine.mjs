@@ -90,9 +90,9 @@ export function makeFiller(words) {
     const unmark = (i, x) => { put[i] = null; used.delete(x.base); used.delete(x.w); };
 
     dom = propagate(dom, slots.keys()); if (!dom) return null;
-    // primero actualidad (hasta 5) y después cultura general (hasta 3)
+    // primero actualidad (hasta 5) y después cultura general (hasta 5; el resto entra por puntaje)
     themed.forEach((group, g) => { let placed = 0; for (const x of group) {
-      if (placed >= (g ? 3 : 5)) break;
+      if (placed >= 5) break;
       if (!free(x)) continue;
       for (const s of shuffle(slots.filter((s) => !put[s.i] && s.cells.length === x.w.length), r)) {
         const k = I[s.i].pos.get(x); if (!(dom[s.i][k >> 5] & (1 << (k & 31)))) continue;
@@ -109,7 +109,7 @@ export function makeFiller(words) {
       if (best < 0) return true;
       const room = (d) => { let t = 0; for (let i = 0; i < d.length; i++) if (!put[i] && i !== best) t += Math.log2(size(d[i])); return t; };
       const cand = items(dom[best], I[best].list).filter(free).map((x) => [x.s + r() * 3, x]).sort((a, b) => b[0] - a[0]).slice(0, 12)
-        .map(([v, x]) => { const d = attempt(best, x); return d && [v * 0.6 + room(d), x, d]; }).filter(Boolean).sort((a, b) => b[0] - a[0]).slice(0, 5);
+        .map(([v, x]) => { const d = attempt(best, x); return d && [v * 2.5 + room(d), x, d]; }).filter(Boolean).sort((a, b) => b[0] - a[0]).slice(0, 5);
       const keep = dom;
       for (const [, x, d] of cand) {
         dom = d; mark(best, x); if (go()) return true;

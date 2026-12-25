@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { N, rng, shuffle, pattern, makeFiller } from './engine.mjs';
+import { N, rng, pattern, makeFiller } from './engine.mjs';
 import { freshEntries } from './news.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -32,7 +32,7 @@ export async function generate(date, { budget = 5000 } = {}) {
     if (freshBy.has(w)) continue;
     const seen = recent.get(w);
     let s = 5 - Math.log2(Math.max(e.r, 500) / 500) * 0.6;
-    if (e.k) s += 2.5;
+    if (e.k) s += e.k === 2 ? 8 : 5;
     if (e.u) s -= 2;
     if (e.c.every((c) => c[0] === 'plural' || c[1].startsWith('He, she'))) s -= 1.5;
     if (seen !== undefined) { if (w.length > 5 || (w.length > 3 && seen < 14)) continue; s -= 6 / (1 + seen / 6); }
@@ -47,11 +47,11 @@ export async function generate(date, { budget = 5000 } = {}) {
   while ((Date.now() < deadline && solved < 40) || (!best && Date.now() < deadline + 60000)) {
     const topNews = news.map((x) => [x.f.weight * (0.35 + r()), x]).sort((a, b) => b[0] - a[0]).slice(0, 30).map((x) => x[1]);
     const topics = new Set(); const uniq = topNews.filter((x) => !topics.has(x.base) && topics.add(x.base));
-    tries++; const res = fill(pattern(r), [uniq, shuffle([...cult], r).slice(0, 8)], r);
+    tries++; const res = fill(pattern(r), [uniq, cult.map((x) => [r() * (x.e.k === 2 ? 1 : 0.6), x]).sort((a, b) => b[0] - a[0]).slice(0, 60).map((x) => x[1])], r);
     if (!res) continue;
     solved++;
     const nf = res.filter((s) => s.x.f).length, nc = res.filter((s) => s.x.e?.k).length;
-    const score = res.reduce((a, s) => a + s.x.s, 0) / res.length + Math.min(nf, 6) * 0.6 + Math.min(nc, 7) * 0.2;
+    const score = res.reduce((a, s) => a + s.x.s, 0) / res.length + Math.min(nf, 6) * 0.6 + Math.min(nc, 14) * 0.35;
     if (!best || score > best.score) best = { score, res };
   }
   if (!best) throw new Error('No se pudo completar la grilla para ' + date);
@@ -102,9 +102,9 @@ export function validate(p) {
   for (const k in g) if (!!g[k] !== !!g[p.size * p.size - 1 - k]) throw new Error('Grilla asimétrica');
 }
 
-export async function ensure(date, force = false) {
+export async function ensure(date, force = false, budget = 8000) {
   if (!force && existsSync(join(OUT, date + '.json'))) return false;
-  await generate(date);
+  await generate(date, { budget });
   return true;
 }
 
@@ -112,5 +112,5 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2), force = args.includes('--force');
   const given = args.filter((a) => /^\d{4}-\d\d-\d\d$/.test(a));
   // sin fecha: hoy (si faltara) y mañana, para que esté listo a medianoche
-  for (const d of given.length ? given : [localDate(), localDate(1)]) console.log(d, (await ensure(d, force)) ? 'generado' : 'ya existía');
+  for (const d of given.length ? given : [localDate(), localDate(1)]) console.log(d, (await ensure(d, force, 40000)) ? 'generado' : 'ya existía');
 }

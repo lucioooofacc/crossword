@@ -4,8 +4,6 @@ import { readFileSync } from 'node:fs';
 import { validate } from '../scripts/generate.mjs';
 import { pattern, rng, N } from '../scripts/engine.mjs';
 
-const blocked = readFileSync(new URL('../data/blocklist.txt', import.meta.url), 'utf8').split('\n').filter((l) => l && !l.startsWith('#'));
-const BLOCKED = new RegExp(`^(${blocked.join('|')})$`, 'i');
 const read = (f) => JSON.parse(readFileSync(new URL('../public/puzzles/' + f, import.meta.url)));
 for (const d of read('index.json')) test('crucigrama ' + d, () => {
   const p = read(d + '.json');
@@ -14,7 +12,6 @@ for (const d of read('index.json')) test('crucigrama ' + d, () => {
   assert.ok(words.length >= 30);
   for (const e of p.entries) {
     assert.match(e.answer, /^[A-Z]{3,}$/);
-    assert.doesNotMatch(e.answer, BLOCKED);
     assert.ok(!e.clue.toUpperCase().split(/[^A-Z]+/).includes(e.answer), `${e.answer} aparece en su pista`);
   }
 });

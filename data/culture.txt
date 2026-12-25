@@ -404,3 +404,556 @@ OXFORD|Oldest English-speaking university
 YALE|Ivy League university in New Haven
 HARVARD|Oldest university in the US
 ETON|Boys' school where Prince William studied
+# --- Música, 2000 en adelante ---
+EMINEM|The Real Slim Shady rapper
+GAGA|Poker Face singer Lady ___
+KESHA|Tik Tok singer, 2009
+KATY|Firework singer ___ Perry
+PERRY|Teenage Dream singer Katy
+BRITNEY|Toxic singer ___ Spears
+SPEARS|Toxic singer Britney
+USHER|Yeah! singer, 2004
+KANYE|The College Dropout rapper ___ West
+DRAKE|Canadian rapper of Hotline Bling
+KENDRICK|HUMBLE. and Not Like Us rapper ___ Lamar
+LAMAR|Rapper Kendrick, winner of a 2018 Pulitzer Prize
+BIEBER|Baby singer Justin
+SHEERAN|Shape of You singer Ed
+BILLIE|Bad Guy singer ___ Eilish
+EILISH|Bad Guy singer Billie
+DUA|Levitating singer ___ Lipa
+LIPA|Levitating singer Dua
+LORDE|Royals singer from New Zealand
+SIA|Chandelier singer
+PINK|Get the Party Started singer
+OLIVIA|Drivers License singer ___ Rodrigo
+RODRIGO|Drivers License singer Olivia
+SABRINA|Espresso singer ___ Carpenter
+CARPENTER|Espresso singer Sabrina
+CHAPPELL|Good Luck, Babe! singer ___ Roan
+ROAN|Pink Pony Club singer Chappell
+CHARLI|Brat singer ___ XCX
+BRAT|Charli XCX album with a lime green cover
+HARRY|As It Was singer ___ Styles
+STYLES|As It Was singer Harry
+WEEKND|Blinding Lights singer, with "The"
+ARIANA|Thank U, Next singer ___ Grande
+GRANDE|Thank U, Next singer Ariana
+MILEY|Wrecking Ball singer ___ Cyrus
+CYRUS|Flowers singer Miley
+BRUNO|Uptown Funk singer ___ Mars
+MARS|Just the Way You Are singer Bruno
+DOJA|Say So singer ___ Cat
+SZA|Kill Bill and Snooze singer
+LIZZO|Truth Hurts singer and flautist
+HOZIER|Irish singer of Take Me to Church
+AMY|Rehab singer ___ Winehouse
+WINEHOUSE|Back to Black singer Amy
+DUFFY|Mercy singer from Wales, 2008
+DIDO|White Flag singer
+SHAGGY|It Wasn't Me singer, or Scooby-Doo's friend
+OUTKAST|Hey Ya! duo
+GORILLAZ|Virtual band of Feel Good Inc.
+KILLERS|Mr. Brightside band, with "The"
+STROKES|Last Nite band, with "The"
+MUSE|British band of Uprising and Starlight
+KEANE|Somewhere Only We Know band
+ARCTIC|___ Monkeys, band of Do I Wanna Know?
+MONKEYS|Arctic ___, band of Do I Wanna Know?
+IMAGINE|___ Dragons, band of Radioactive
+DRAGONS|Imagine ___, band of Believer
+PARAMORE|Misery Business band led by Hayley Williams
+GREENDAY|American Idiot band (2 words)
+LINKIN|___ Park, band of In the End and Numb
+EVANESCENCE|Bring Me to Life band
+MGMT|Kids and Electric Feel duo
+DAFT|___ Punk, duo of Get Lucky and One More Time
+AVICII|Swedish DJ of Wake Me Up
+SKRILLEX|Dubstep producer of Bangarang
+TIESTO|Dutch DJ of The Business
+GUETTA|French DJ of Titanium
+BTS|K-pop group of Dynamite and Butter
+PSY|Gangnam Style singer
+GANGNAM|Psy's 2012 hit: "___ Style"
+ROSALIA|Spanish singer of Malamente and Motomami
+BUNNY|Puerto Rican star Bad ___
+BIZARRAP|Argentine producer known for his Music Sessions
+KAROL|Colombian singer ___ G
+BALVIN|Mi Gente singer J ___
+MALUMA|Colombian singer of Felices los 4
+FONSI|Despacito singer Luis
+DESPACITO|Luis Fonsi's worldwide hit of 2017
+GASOLINA|Daddy Yankee hit of 2004
+YANKEE|Gasolina singer Daddy ___
+CALLE|Residente's group, ___ 13
+DUKI|Argentine trap star of Goteo
+TINI|Argentine singer of Miénteme and La Triple T
+SPOTIFY|Swedish music streaming service
+COACHELLA|Music festival in the California desert
+ERAS|Taylor Swift's record-breaking tour of 2023-24, The ___ Tour
+FOLKLORE|Taylor Swift album of 2020
+MIDNIGHTS|Taylor Swift album of 2022 with Anti-Hero
+REPUTATION|Taylor Swift album of 2017 with a snake theme
+LEMONADE|Beyoncé album of 2016
+RENAISSANCE|Beyoncé album of 2022 with Break My Soul
+MANESKIN|Italian rock band that won Eurovision 2021
+JONAS|Family name of brothers Nick, Joe and Kevin
+SHAWN|Stitches singer ___ Mendes
+CAMILA|Havana singer ___ Cabello
+POST|Circles singer ___ Malone
+MALONE|Sunflower singer Post
+TRAVIS|Sicko Mode rapper ___ Scott
+CARDI|Bodak Yellow rapper ___ B
+NICKI|Super Bass rapper ___ Minaj
+MINAJ|Super Bass rapper Nicki
+NAS|Old Town Road rapper Lil ___ X
+TYLER|Earfquake rapper ___, the Creator
+PHARRELL|Happy singer ___ Williams
+HAPPY|Pharrell Williams hit of 2013
+UMBRELLA|Rihanna hit of 2007 featuring Jay-Z
+SKYFALL|Adele's Oscar-winning James Bond song
+HALO|Beyoncé ballad, or Master Chief's video game series
+ROYALS|Lorde's debut hit of 2013
+VIVA|Coldplay's ___ la Vida
+CLOCKS|Coldplay hit of 2002 with a famous piano riff
+PARACHUTES|Coldplay's debut album, from 2000
+# --- Películas, 2000 en adelante ---
+INCEPTION|Nolan film of 2010 about dreams within dreams
+MEMENTO|Nolan film of 2000 told in reverse order
+TENET|Nolan film of 2020 with a palindromic title
+DUNKIRK|Nolan war film of 2017
+OPPENHEIMER|Best Picture winner about the father of the atomic bomb
+PARASITE|South Korean film that won Best Picture in 2020
+MOONLIGHT|Best Picture winner announced after the La La Land mix-up
+ROMA|Alfonso Cuarón film of 2018 in black and white
+GRAVITY|Space film of 2013 with Sandra Bullock
+BIRDMAN|Iñárritu film of 2014 with Michael Keaton
+REVENANT|DiCaprio finally won an Oscar for this film, The ___
+WHIPLASH|Film of 2014 about a jazz drummer and a brutal teacher
+AMELIE|French film of 2001 set in Montmartre
+CHICAGO|Musical that won Best Picture in 2003
+CRASH|Best Picture winner of 2006
+ARGO|Ben Affleck film of 2012 about a rescue from Tehran
+SPOTLIGHT|Best Picture winner about Boston Globe reporters
+NOMADLAND|Best Picture winner of 2021 with Frances McDormand
+CODA|Best Picture winner of 2022 about a deaf family
+ANORA|Sean Baker film that won Best Picture in 2025
+CONCLAVE|Ralph Fiennes film of 2024 about electing a pope
+WICKED|Musical film of 2024 with Ariana Grande and Cynthia Erivo
+ELPHABA|Green-skinned witch in Wicked
+GLINDA|Good witch played by Ariana Grande in Wicked
+DUNE|Denis Villeneuve film set on Arrakis
+ARRAKIS|Desert planet in Dune
+CHALAMET|Actor Timothée, star of Dune and Wonka
+ZENDAYA|Actress in Euphoria, Dune and Challengers
+ARRIVAL|Denis Villeneuve film of 2016 with Amy Adams and aliens
+SICARIO|Denis Villeneuve film of 2015 about drug cartels
+JOAQUIN|Joker star ___ Phoenix
+PHOENIX|Joker star Joaquin
+LEDGER|The Dark Knight's Joker, Heath ___
+HEATH|The Dark Knight's Joker, ___ Ledger
+BANE|Masked Batman villain played by Tom Hardy
+THANOS|Marvel villain who snaps his fingers
+GROOT|Tree-like Guardian of the Galaxy
+ROCKET|Raccoon Guardian of the Galaxy
+GAMORA|Green-skinned Guardian of the Galaxy
+WAKANDA|Black Panther's kingdom
+AVENGERS|Marvel team of Iron Man, Thor and Hulk
+ENDGAME|Avengers film of 2019
+IRONMAN|Robert Downey Jr.'s Marvel hero (2 words)
+STARK|Iron Man's real name, Tony ___
+DEADPOOL|Marvel antihero played by Ryan Reynolds
+LOGAN|Wolverine film of 2017
+WOLVERINE|Hugh Jackman's clawed mutant
+VENOM|Marvel antihero played by Tom Hardy
+ANTMAN|Shrinking Marvel hero played by Paul Rudd (2 words)
+AQUAMAN|DC hero played by Jason Momoa
+MOMOA|Aquaman actor Jason
+GADOT|Wonder Woman actress Gal
+HARLEY|DC antiheroine ___ Quinn
+MARGOT|Barbie star ___ Robbie
+ROBBIE|Barbie star Margot
+GOSLING|Barbie and La La Land actor Ryan
+KEN|Barbie's boyfriend
+GERWIG|Barbie director Greta
+SCARLETT|Black Widow actress ___ Johansson
+KATNISS|Heroine of The Hunger Games
+EVERDEEN|Hunger Games heroine Katniss
+PEETA|Katniss's baker in The Hunger Games
+HUNGER|Jennifer Lawrence film series, The ___ Games
+TWILIGHT|Vampire saga with Bella and Edward
+BELLA|Heroine of Twilight
+EDWARD|Vampire in Twilight
+PATTINSON|Twilight and The Batman actor Robert
+HERMIONE|Harry Potter's cleverest friend
+RON|Harry Potter's red-haired friend
+DOBBY|House-elf freed by Harry Potter
+SNAPE|Potions teacher at Hogwarts
+HAGRID|Gamekeeper at Hogwarts
+HOGWARTS|Harry Potter's school
+VOLDEMORT|Harry Potter's archenemy
+GOLLUM|The Lord of the Rings creature obsessed with his "precious"
+SAURON|The Lord of the Rings' dark lord
+LEGOLAS|Orlando Bloom's elf in The Lord of the Rings
+ARAGORN|Viggo Mortensen's role in The Lord of the Rings
+MORDOR|One does not simply walk into this land
+SPARROW|Pirates of the Caribbean captain, Jack ___
+DEPP|Pirates of the Caribbean actor Johnny
+WONKA|Chocolate factory owner Willy
+DORY|Forgetful blue fish in a Pixar film
+WALLE|Pixar's lonely rubbish-collecting robot of 2008
+RATATOUILLE|Pixar film about a rat who cooks in Paris
+REMY|Rat chef in Ratatouille
+CARS|Pixar film with Lightning McQueen
+MCQUEEN|Pixar racing car Lightning ___
+COCO|Pixar film about the Day of the Dead
+MIGUEL|Boy musician in Pixar's Coco
+SOUL|Pixar film of 2020 about a jazz pianist
+LUCA|Pixar film of 2021 set on the Italian coast
+BRAVE|Pixar film about Merida, a Scottish princess
+MERIDA|Red-haired archer princess in Pixar's Brave
+JOY|Yellow emotion in Pixar's Inside Out
+ANXIETY|Orange new emotion in Inside Out 2
+ENCANTO|Disney film set in Colombia with the Madrigals
+MIRABEL|Heroine of Disney's Encanto
+MOANA|Disney heroine from Polynesia
+MAUI|Demigod in Disney's Moana, or Hawaiian island
+OLAF|Snowman in Disney's Frozen
+ANNA|Elsa's sister in Frozen
+TANGLED|Disney film of 2010 about Rapunzel
+ZOOTOPIA|Disney film with a rabbit police officer called Judy Hopps
+MINIONS|Gru's little yellow helpers
+GRU|Villain-turned-hero of Despicable Me
+DONKEY|Shrek's talkative friend
+FIONA|Shrek's princess
+MANNY|Mammoth in Ice Age
+SCRAT|Acorn-obsessed animal in Ice Age
+KUNGFU|DreamWorks film of 2008, ___ Panda (2 words)
+TOOTHLESS|Black dragon in How to Train Your Dragon
+BORAT|Sacha Baron Cohen's fake Kazakh journalist
+SAW|Horror film series with the killer Jigsaw
+JUNO|Film of 2007 with Elliot Page as a pregnant teenager
+HER|Spike Jonze film of 2013 about falling in love with an AI
+KILLBILL|Tarantino film with Uma Thurman as The Bride (2 words)
+DJANGO|Tarantino film of 2012, ___ Unchained
+MATRIX|Film series with a red pill and a blue pill, with "The"
+NEO|Keanu Reeves's character in The Matrix
+KEANU|John Wick actor ___ Reeves
+REEVES|John Wick actor Keanu
+WICK|Keanu Reeves's hitman, John ___
+BOURNE|Matt Damon's spy who lost his memory
+CRAIG|James Bond actor in Casino Royale and Skyfall
+NAVI|Blue people of Pandora in Avatar
+PANDORA|Moon where Avatar is set
+DICAPRIO|Inception and The Revenant actor Leonardo
+VILLENEUVE|Dune director Denis
+GHIBLI|Japanese studio behind Spirited Away
+TOTORO|Ghibli's giant furry forest spirit
+SPIRITED|Miyazaki film of 2001, ___ Away
+MAVERICK|Top Gun sequel of 2022
+MEGAN|Killer doll film of 2022, spelled with a 3
+GET|Jordan Peele film of 2017, ___ Out
+PEELE|Director of Get Out, Us and Nope
+NOPE|Jordan Peele film of 2022, or a casual "no"
+MIDSOMMAR|Ari Aster horror film set at a Swedish festival
+HEREDITARY|Ari Aster horror film with Toni Collette
+TITANE|French film that won the Palme d'Or in 2021
+DARIN|El secreto de sus ojos actor Ricardo
+# --- Series ---
+LOST|Series about plane crash survivors on a mysterious island
+HOUSE|Medical drama with Hugh Laurie
+DEXTER|Miami blood expert and secret serial killer
+WHITE|Breaking Bad's Walter ___
+WALTER|Breaking Bad's ___ White
+HEISENBERG|Walter White's alias in Breaking Bad
+JESSE|Walter White's partner, ___ Pinkman
+PINKMAN|Walter White's partner Jesse
+SAUL|Breaking Bad spin-off, Better Call ___
+BREAKING|Series about a chemistry teacher turned drug maker, ___ Bad
+THRONES|HBO fantasy series, Game of ___
+ARYA|Youngest daughter of Ned Stark
+SANSA|Arya Stark's sister
+TYRION|Peter Dinklage's role in Game of Thrones
+CERSEI|Queen played by Lena Headey in Game of Thrones
+DAENERYS|Mother of Dragons in Game of Thrones
+SNOW|Game of Thrones hero Jon ___
+HODOR|Game of Thrones giant who only says his own name
+WESTEROS|Continent in Game of Thrones
+TARGARYEN|Family at the centre of House of the Dragon
+ELEVEN|Girl with telekinetic powers in Stranger Things
+HAWKINS|Indiana town in Stranger Things
+VECNA|Villain of Stranger Things 4
+HOPPER|Police chief in Stranger Things
+STRANGER|Netflix series set in the 1980s, ___ Things
+SQUID|Korean survival series, ___ Game
+WEDNESDAY|Netflix series with Jenna Ortega as an Addams
+ORTEGA|Wednesday actress Jenna
+CROWN|Netflix series about Queen Elizabeth II, with "The"
+NARCOS|Netflix series about Pablo Escobar
+ESCOBAR|Colombian drug lord in Narcos, Pablo
+ELITE|Spanish Netflix series set at Las Encinas school
+BERLIN|Money Heist character played by Pedro Alonso
+NAIROBI|Money Heist character played by Alba Flores
+TOKYO|Narrator of Money Heist
+HEIST|Netflix hit with red jumpsuits and Dalí masks, Money ___
+WITCHER|Geralt of Rivia's profession, with "The"
+GERALT|Monster hunter of Rivia
+MANDALORIAN|Star Wars series with Baby Yoda, with "The"
+GROGU|Baby Yoda's real name
+ANDOR|Star Wars series with Diego Luna
+PASCAL|The Mandalorian and The Last of Us actor Pedro
+JOEL|Pedro Pascal's role in The Last of Us
+ELLIE|Teenage girl immune to the infection in The Last of Us
+SUCCESSION|HBO series about the Roy family's media empire
+ROY|Family name in Succession
+SEVERANCE|Series where office workers' memories are split
+SOPRANO|New Jersey mob boss Tony
+WIRE|HBO crime series set in Baltimore, with "The"
+MADMEN|Series about 1960s advertising executives (2 words)
+DRAPER|Mad Men's main character, Don ___
+OFFICE|Sitcom at the Dunder Mifflin paper company, with "The"
+DWIGHT|Beet farmer and salesman in The Office
+MICHAEL|Steve Carell's role in The Office, ___ Scott
+SHELDON|Jim Parsons's physicist in The Big Bang Theory
+PENNY|Sheldon and Leonard's neighbour in The Big Bang Theory
+BARNEY|How I Met Your Mother's "legendary" womaniser
+TED|How I Met Your Mother's narrator
+LASSO|American football coach in England, Ted ___
+FLEABAG|Phoebe Waller-Bridge's series with a hot priest
+SHERLOCK|BBC series with Benedict Cumberbatch
+PEAKY|Birmingham gangster series, ___ Blinders
+SHELBY|Peaky Blinders boss Tommy
+DOWNTON|British period drama, ___ Abbey
+GLEE|Musical series about a high school choir
+GOSSIP|Series about rich New York teenagers, ___ Girl
+SERENA|Blake Lively's role in Gossip Girl
+GREYS|Long-running medical drama, ___ Anatomy
+MEREDITH|Grey's Anatomy doctor ___ Grey
+HOMELAND|Spy series with Claire Danes
+CARRIE|Sex and the City's columnist ___ Bradshaw
+EUPHORIA|HBO teen drama with Zendaya as Rue
+BRIDGERTON|Netflix romance with Regency balls and Lady Whistledown
+CHERNOBYL|HBO miniseries of 2019 about a nuclear disaster
+BEAR|Series about a Chicago restaurant, with "The"
+CARMY|Chef played by Jeremy Allen White in The Bear
+LOTUS|HBO satire set at luxury hotels, The White ___
+SHOGUN|Emmy-winning series of 2024 set in feudal Japan
+FALLOUT|Post-nuclear video game series adapted for TV in 2024
+ARCANE|Animated series based on League of Legends
+RICK|Mad scientist and Morty's grandfather
+MORTY|Rick's nervous grandson
+BOJACK|Netflix's washed-up horse actor ___ Horseman
+BLUEY|Australian cartoon about a blue heeler puppy
+SPONGEBOB|He lives in a pineapple under the sea
+PEPPA|Cartoon pig with a brother called George
+NARUTO|Orange-clad ninja of a famous anime
+GOKU|Hero of Dragon Ball
+LUFFY|Straw-hatted captain in One Piece
+ADOLESCENCE|One-take British miniseries of 2025 with Stephen Graham
+ETERNAUTA|Netflix series with Ricardo Darín and deadly snow, El ___
+NETFLIX|Streaming service that began by posting DVDs
+HBO|Channel of The Sopranos and Succession (abbr.)
+HULU|US streaming service behind The Handmaid's Tale
+TWITCH|Streaming platform popular with gamers
+# --- Videojuegos ---
+LUIGI|Mario's taller brother in green
+YOSHI|Mario's green dinosaur
+PEACH|Princess rescued by Mario
+BOWSER|Mario's spiky-shelled enemy
+TOAD|Mushroom-headed character in Mario games
+WARIO|Mario's greedy yellow-capped rival
+KIRBY|Nintendo's round pink hero
+LINK|Hero who rescues Princess Zelda
+HYRULE|Kingdom in the Zelda games
+GANON|Zelda villain
+SAMUS|Bounty hunter in Metroid
+SONIC|Sega's blue hedgehog
+TAILS|Sonic's two-tailed fox friend
+PIKACHU|Yellow electric Pokémon
+POKEMON|Franchise that sent players out into the streets with a 2016 app
+EEVEE|Pokémon with eight possible evolutions
+CHARIZARD|Orange fire-breathing Pokémon
+WII|Nintendo console of 2006 with a motion controller
+SWITCH|Nintendo hybrid console of 2017
+XBOX|Microsoft's games console
+SONY|Company that makes the PlayStation
+PLAYSTATION|Console series with the DualShock controller
+SEGA|Company behind the Dreamcast
+STEAM|Valve's PC games shop
+VALVE|Company behind Half-Life and Portal
+PORTAL|Puzzle game with GLaDOS and a promise of cake
+MINECRAFT|Best-selling video game, made of blocks
+CREEPER|Green exploding monster in Minecraft
+STEVE|Default player character in Minecraft
+FORTNITE|Battle royale game by Epic
+ROBLOX|Platform where children make and play games
+TERRARIA|2D sandbox game of digging, fighting and building
+STARDEW|Farming game, ___ Valley
+UNDERTALE|Role-playing game of 2015 where you can spare every monster
+HADES|Escape-from-the-underworld game of 2020
+CELESTE|Platform game of 2018 about climbing a mountain
+CUPHEAD|Hard game drawn like a 1930s cartoon
+HOLLOW|Insect-themed adventure of 2017, ___ Knight
+SILKSONG|Long-awaited sequel to Hollow Knight
+ELDEN|FromSoftware's Game of the Year of 2022, ___ Ring
+SEKIRO|FromSoftware game about a one-armed shinobi
+BLOODBORNE|FromSoftware's gothic horror game of 2015
+SKYRIM|Elder Scrolls game with dragons and an arrow in the knee
+ZOMBIES|Enemies in a 2009 game against Plants
+KRATOS|Main character of God of War
+ATREUS|Kratos's son in God of War
+LARA|Tomb Raider heroine ___ Croft
+CROFT|Tomb Raider heroine Lara
+CORTANA|Master Chief's AI companion in Halo
+DOOM|Shooter that fans run on every device imaginable
+DOTA|Valve's rival to League of Legends
+LEAGUE|Riot's online game, ___ of Legends
+VALORANT|Riot's tactical shooter
+OVERWATCH|Blizzard's hero shooter
+TRACER|Time-jumping British hero of Overwatch
+DIABLO|Blizzard's action role-playing series set in Sanctuary
+WARCRAFT|Blizzard's online fantasy, World of ___
+STARCRAFT|Strategy game of Terrans, Zerg and Protoss
+SIMS|Life simulation game, with "The"
+GTA|Series with San Andreas and Vice City (abbr.)
+TREVOR|One of three playable criminals in Grand Theft Auto V
+ARTHUR|Red Dead Redemption 2 outlaw ___ Morgan
+UNCHARTED|Treasure-hunting series with Nathan Drake
+EZIO|Assassin's Creed II hero from Florence
+SNAKE|Game on old Nokia phones, or Metal Gear's hero
+TETRIS|Game finally "beaten" by a 13-year-old in 2023
+CANDY|King's sweet mobile game, ___ Crush
+CRUSH|King's sweet mobile game, Candy ___
+ANGRY|Mobile game of slingshots and pigs, ___ Birds
+FLAPPY|Mobile game removed by its creator in 2014, ___ Bird
+WORDLE|Five-letter guessing game bought by the New York Times
+AMONG|Spaceship game with an impostor, ___ Us
+IMPOSTOR|Secret killer in Among Us
+BALATRO|Poker-themed roguelike of 2024
+PACMAN|Yellow dot-eater chased by ghosts
+SPLATOON|Nintendo shooter with ink and squids
+ASTRO|PlayStation's little robot ___ Bot
+STARFIELD|Bethesda's space game of 2023
+CYBERPUNK|Night City game with Keanu Reeves, ___ 2077
+WITCHER|CD Projekt role-playing series, The ___
+# --- Tecnología e internet ---
+IPHONE|Phone presented by Steve Jobs in 2007
+IPAD|Apple tablet
+IPOD|It put "1,000 songs in your pocket"
+AIRPODS|Apple's wireless earphones
+SIRI|Apple's voice assistant
+ALEXA|Amazon's voice assistant
+JOBS|Apple co-founder Steve
+WOZNIAK|Apple co-founder Steve
+GATES|Microsoft co-founder Bill
+BEZOS|Amazon founder Jeff
+MUSK|Tesla and SpaceX boss Elon
+ELON|Tesla and SpaceX boss ___ Musk
+ALTMAN|OpenAI boss Sam
+OPENAI|Company behind ChatGPT
+CHATGPT|OpenAI chatbot launched in November 2022
+CLAUDE|Anthropic's AI model
+GEMINI|Google's AI model, or a zodiac sign
+NVIDIA|Chip maker that boomed with artificial intelligence
+INTEL|Chip maker of the Pentium
+AMD|Maker of Ryzen processors (abbr.)
+FACEBOOK|Social network founded at Harvard in 2004
+META|Facebook's parent company since 2021
+ZUCKERBERG|Facebook founder Mark
+TWITTER|Social network renamed X in 2023
+TWEET|Short post under a blue bird logo
+INSTAGRAM|Photo app bought by Facebook in 2012
+WHATSAPP|Messaging app with a green icon and blue ticks
+TELEGRAM|Messaging app created by Pavel Durov
+TIKTOK|Short video app owned by ByteDance
+SNAPCHAT|App whose messages disappear
+YOUTUBE|Video site whose first upload was "Me at the zoo"
+REDDIT|Site divided into communities whose names begin with r/
+DISCORD|Chat app popular with gamers
+SKYPE|Video call service shut down in 2025
+ZOOM|Video call app of the 2020 lockdowns
+MYSPACE|Social network where Tom was everybody's friend
+TINDER|Dating app where you swipe right
+WIKIPEDIA|Free encyclopedia launched in 2001
+UBER|Ride app founded in San Francisco in 2009
+AIRBNB|Home rental site that began with air mattresses
+PAYPAL|Online payment company once run by Peter Thiel
+EBAY|Online auction site
+BITCOIN|Cryptocurrency created by Satoshi Nakamoto
+SATOSHI|Bitcoin's mysterious creator, ___ Nakamoto
+ETHEREUM|Cryptocurrency created by Vitalik Buterin
+NFT|Digital collectible that boomed in 2021 (abbr.)
+MEME|Joke image that spreads online
+SELFIE|Oxford's Word of the Year of 2013
+EMOJI|Oxford's 2015 Word of the Year was one of these
+RIZZ|Oxford's Word of the Year of 2023: charisma, in slang
+PODCAST|Audio show you download or stream
+BLOG|Online diary
+HASHTAG|The # symbol on social media
+CHROME|Google's web browser
+FIREFOX|Mozilla's web browser
+GMAIL|Google's email service
+NOKIA|Finnish maker of the indestructible 3310
+BLACKBERRY|Phone with a tiny keyboard, loved by executives
+SAMSUNG|South Korean maker of Galaxy phones
+GALAXY|Samsung phone series
+HUAWEI|Chinese phone maker
+XIAOMI|Chinese phone maker founded by Lei Jun
+KINDLE|Amazon's e-reader
+ROOMBA|Robot vacuum cleaner
+GOPRO|Small camera for extreme sports
+DRONE|Flying machine without a pilot
+BLUETOOTH|Wireless technology named after a Viking king
+SPACEX|Company behind the Falcon 9 rocket
+FALCON|SpaceX rocket, ___ 9
+STARSHIP|SpaceX's giant rocket
+STARLINK|SpaceX's satellite internet
+GITHUB|Code hosting site bought by Microsoft in 2018
+UBUNTU|Linux distribution with an African name
+DEBIAN|Linux distribution whose releases are named after Toy Story characters
+JAVA|Programming language, or an Indonesian island
+RUST|Programming language with a crab mascot
+TESLA|Electric car company with the Model S and Cybertruck
+CYBERTRUCK|Tesla's angular pickup
+VISTA|Unloved Windows version of 2007
+NAPSTER|Music-sharing service shut down in 2001
+WEBB|Space telescope launched on Christmas Day 2021
+CURIOSITY|Mars rover that landed in 2012
+CRISPR|Gene-editing technique that won a 2020 Nobel Prize
+# --- Mundo, 2000 en adelante ---
+MBAPPE|France striker who scored three goals in the 2022 World Cup final
+NEYMAR|Brazilian star who moved to PSG for a record fee in 2017
+RONALDO|Portugal's all-time top scorer Cristiano
+HAALAND|Norwegian striker of Manchester City, Erling
+YAMAL|Teenage star of Spain's Euro 2024 win, Lamine
+SCALONI|Coach of Argentina's 2022 World Cup winners
+SUAREZ|Uruguay's all-time top scorer Luis
+FORLAN|Best player of the 2010 World Cup, from Uruguay
+CAVANI|Uruguayan striker Edinson
+PHELPS|Swimmer with 23 Olympic gold medals
+BILES|American gymnast Simone
+DJOKOVIC|Serbian winner of 24 Grand Slam singles titles
+ALCARAZ|Spanish tennis star Carlos
+SINNER|Italian tennis star Jannik
+LEBRON|Basketball star ___ James
+CURRY|Basketball's three-point king Stephen
+HAMILTON|Seven-time Formula One champion Lewis
+COLAPINTO|Argentine Formula One driver Franco
+VUVUZELA|Noisy horn of the 2010 World Cup
+MERKEL|German chancellor from 2005 to 2021
+MACRON|French president elected in 2017
+TRUMP|45th and 47th US president
+BIDEN|46th US president
+KAMALA|US vice president ___ Harris
+MUJICA|Uruguayan president famous for his humble life
+ZELENSKY|Ukrainian president and former comedian
+THUNBERG|Swedish climate activist Greta
+GRETA|Climate activist ___ Thunberg
+MALALA|Youngest winner of the Nobel Peace Prize
+BREXIT|Britain's departure from the EU
+COVID|Pandemic disease that appeared in 2019
+PFIZER|Drug company that made a Covid vaccine with BioNTech
+FRANCIS|First Latin American pope
+LEO|Name chosen by the American pope elected in 2025
+KATRINA|Hurricane that flooded New Orleans in 2005
+BANKSY|Anonymous British street artist

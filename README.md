@@ -25,11 +25,17 @@ Abrí http://localhost:4711. Si falta el crucigrama de hoy o el de mañana, el s
 | Formas verbales, plurales, comparativos | Reglas propias y `data/irregular-verbs.txt` |
 | Cultura general | `data/culture.txt`, escrito a mano |
 
-Para sumar pistas, agregá líneas `RESPUESTA|Pista` en `data/culture.txt`. Para prohibir palabras, usá `data/blocklist.txt`. Después reconstruí el diccionario:
+Para sumar pistas, agregá líneas `RESPUESTA|Pista` en `data/culture.txt`. No hay filtro de temas ni de palabras. Lo que va después del primer `# ---` cuenta como reciente (2000 en adelante) y aparece más seguido. Después reconstruí el diccionario:
 
     node scripts/build-lexicon.mjs <carpeta dict de WordNet> <en_50k.txt>
 
 WordNet: paquete npm `wordnet-db` 3.1. Frecuencias: `content/2018/en/en_50k.txt` de github.com/hermitdave/FrequencyWords.
+
+## Puntos, estadísticas y cuentas
+
+El puntaje está en `public/store.js` y las estadísticas del mes en `public/stats.js`. Sin cuenta, las partidas quedan en el navegador.
+
+Las cuentas usan Firebase (Auth con email y contraseña, y Firestore). `public/firebase-config.js` lleva los datos públicos de la app; con `null`, la web funciona sin login. Los permisos están en `firestore.rules`.
 
 ## Comandos
 

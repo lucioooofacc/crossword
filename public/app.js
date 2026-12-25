@@ -1,16 +1,14 @@
+import { store, today, long, clock, points, breakdown } from './store.js';
+import { openStats } from './stats.js';
+import * as cloud from './cloud.js';
+
 const $ = (s) => document.querySelector(s);
-const store = {
-  get(k) { try { return JSON.parse(localStorage.getItem('eleven:' + k)); } catch { return null; } },
-  set(k, v) { try { localStorage.setItem('eleven:' + k, JSON.stringify(v)); } catch { /* modo privado */ } },
-};
-// Se usa la fecha argentina: el crucigrama cambia a la medianoche de Buenos Aires.
-const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Argentina/Buenos_Aires' }).format(new Date());
-const long = (d, o = { weekday: 'long', day: 'numeric', month: 'long' }) => new Intl.DateTimeFormat('en-GB', { ...o, timeZone: 'UTC' }).format(new Date(d + 'T12:00:00Z'));
-const clock = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
 let N, puzzle, days, solution, cells, st, cur, dir = 'across', paused = false;
 
 async function json(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }
+
+const blank = () => ({ v: {}, wrong: {}, shown: {}, errs: 0, t: 0, done: false });
 
 async function start() {
   try {
@@ -28,7 +26,8 @@ async function start() {
     e.cells = [...e.answer].map((_, i) => (e.row + (e.dir === 'down' ? i : 0)) * N + e.col + (e.dir === 'across' ? i : 0));
     e.cells.forEach((c, i) => { solution[c] = e.answer[i]; });
   }
-  st = store.get(puzzle.date) ?? { v: {}, wrong: {}, shown: {}, t: 0, done: false };
+  st = store.get(puzzle.date) ?? blank();
+  paused = false;
   build();
   const first = puzzle.entries.find((e) => e.dir === 'across');
   cur = first.cells[0]; dir = 'across';
@@ -97,10 +96,6 @@ function type(ch) {
   const rest = e.cells.slice(i + 1);
   const nxt = had ? rest[0] : rest.find((c) => !st.v[c]) ?? e.cells.find((c) => !st.v[c]);
   if (nxt !== undefined) cur = nxt;
-  else if (e.cells.every((c) => st.v[c]) && !had) {
-    const l = puzzle.entries, k = l.indexOf(e), open = [...l.slice(k + 1), ...l.slice(0, k)].find((q) => q.cells.some((c) => !st.v[c]));
-    if (open) { dir = open.dir; cur = open.cells.find((c) => !st.v[c]); }
-  }
   save(); finish(); render();
 }
 function erase() {
@@ -118,13 +113,20 @@ function move(dx, dy) {
   cur = y * N + x; if (!entry()) turn(); render();
 }
 
-const save = () => store.set(puzzle.date, st);
+const save = () => { st.u = Date.now(); store.set(puzzle.date, st); cloud.changed(puzzle.date); };
 const scope = (k) => (k === 'letter' ? [cur] : k === 'word' ? entry().cells : Object.keys(solution).map(Number));
 
 function finish() {
   if (st.done || !Object.keys(solution).every((c) => st.v[c] === solution[c])) return;
-  st.done = true; st.wrong = {}; save();
-  const helped = Object.keys(st.shown).length;
+  st.done = true; st.wrong = {};
+  const helped = Object.keys({ ...st.peeked, ...st.shown }).length;
+  const now = { n: Object.keys(solution).length, shown: helped, errs: st.errs ?? 0, t: st.t, day: today() };
+  const again = !!st.res; // sólo cuenta la primera vez
+  st.res ??= now;
+  save(); cloud.flush();
+  $('#points').replaceChildren(...(again ? [['Points from your first solve', points(puzzle.date, st.res)]] : breakdown(puzzle.date, now)).flatMap(([k, v]) => {
+    const dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = k; dd.textContent = v.toLocaleString('en-GB'); return [dt, dd];
+  }));
   $('#result').textContent = `${long(puzzle.date)}, in ${clock(st.t)}${helped ? `, with ${helped} revealed ${helped === 1 ? 'letter' : 'letters'}` : ' and with no letters revealed'}.`;
   const links = puzzle.entries.filter((e) => e.url?.startsWith('https://en.wikipedia.org/'));
   $('#readmore').replaceChildren();
@@ -137,9 +139,10 @@ function finish() {
   setTimeout(() => $('#done').showModal(), matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1300);
 }
 
+const solvedDay = (d) => !!store.get(d)?.res;
 function streak() {
-  let n = 0, i = days[0] === today() && !store.get(days[0])?.done ? 1 : 0;
-  while (days[i] && store.get(days[i])?.done) { n++; i++; }
+  let n = 0, i = days[0] === today() && !solvedDay(days[0]) ? 1 : 0;
+  while (days[i] && solvedDay(days[i])) { n++; i++; }
   return n;
 }
 function archive() {
@@ -149,7 +152,7 @@ function archive() {
     const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('span'), p = store.get(d);
     a.href = '#' + d; a.textContent = long(d);
     if (d === puzzle.date) a.setAttribute('aria-current', 'true');
-    s.textContent = p?.done ? `Solved in ${clock(p.t)}` : p && Object.keys(p.v).length ? 'In progress' : '';
+    s.textContent = p?.res ? `${clock(p.res.t)}, ${points(d, p.res).toLocaleString('en-GB')} points` : p && Object.keys(p.v).length ? 'In progress' : '';
     a.append(s); li.append(a); a.addEventListener('click', () => $('#archive').close()); return li;
   }));
   $('#archive').showModal();
@@ -157,7 +160,7 @@ function archive() {
 
 function tick(k = 1) {
   if (!st) return;
-  if (k && !paused && !st.done && !document.hidden && Object.keys(st.v).length) { st.t += k; if (st.t % 5 === 0) save(); }
+  if (k && !paused && !st.done && !document.hidden && !document.querySelector('dialog[open]')) { st.t += k; if (st.t % 5 === 0) store.set(puzzle.date, st); }
   $('#timer').textContent = clock(st.t);
   $('#timer').classList.toggle('paused', paused);
   $('#timer').setAttribute('aria-label', `${paused ? 'Resume' : 'Pause'} timer, ${clock(st.t)}`);
@@ -184,9 +187,10 @@ $('#grid').addEventListener('keydown', (ev) => {
 $('#prev').onclick = () => step(-1);
 $('#next').onclick = () => step(1);
 $('#timer').onclick = () => { paused = !paused; tick(0); };
+$('#open-stats').onclick = () => puzzle && openStats(days, puzzle.date, streak());
 $('#open-archive').onclick = () => puzzle && archive();
 document.querySelectorAll('[data-check]').forEach((b) => { b.onclick = () => {
-  for (const c of scope(b.dataset.check)) if (st.v[c] && st.v[c] !== solution[c]) st.wrong[c] = 1;
+  for (const c of scope(b.dataset.check)) if (st.v[c] && st.v[c] !== solution[c] && !st.wrong[c]) { st.wrong[c] = 1; st.errs = (st.errs ?? 0) + 1; }
   save(); render(); shut();
 }; });
 document.querySelectorAll('[data-reveal]').forEach((b) => { b.onclick = () => {
@@ -198,7 +202,8 @@ $('#clear').onclick = (ev) => { // dos toques, para no borrar sin querer
   const b = ev.currentTarget;
   if (!armed) { b.textContent = 'Clear all?'; armed = setTimeout(() => { armed = 0; b.textContent = 'Clear'; }, 3000); return; }
   clearTimeout(armed); armed = 0; b.textContent = 'Clear';
-  st = { v: {}, wrong: {}, shown: {}, t: 0, done: false }; $('#grid').classList.remove('solved'); save(); render();
+  // lo revelado, los errores y el tiempo siguen contando hasta resolverlo por primera vez
+  st = st.res ? { ...blank(), res: st.res } : { ...blank(), shown: {}, errs: st.errs ?? 0, t: st.t, peeked: { ...st.peeked, ...st.shown } }; $('#grid').classList.remove('solved'); save(); render();
 };
 const shut = () => { document.querySelectorAll('.menu[open]').forEach((d) => { d.open = false; }); $('#grid').focus({ preventScroll: true }); };
 document.addEventListener('click', (ev) => document.querySelectorAll('.menu[open]').forEach((d) => { if (!d.contains(ev.target)) d.open = false; }));
@@ -217,4 +222,18 @@ for (const row of ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM<']) {
   }
   $('#keys').append(div);
 }
-start();
+// partidas resueltas antes de que hubiera puntos
+async function migrate() {
+  for (const d of days ?? []) {
+    const p = store.get(d);
+    if (!p?.done || p.res) continue;
+    const q = await json(`puzzles/${d}.json`).catch(() => null); if (!q) continue;
+    const seen = new Set(q.entries.flatMap((e) => [...e.answer].map((_, i) => (e.row + (e.dir === 'down' ? i : 0)) * q.size + e.col + (e.dir === 'across' ? i : 0))));
+    p.res = { n: seen.size, shown: Object.keys(p.shown).length, errs: 0, t: p.t, day: null };
+    p.u ??= 1; store.set(d, p); if (d === puzzle.date) st.res = p.res; cloud.changed(d);
+  }
+}
+await start();
+await migrate();
+// al entrar, salir o recibir partidas de otro dispositivo se vuelve a cargar la grilla
+cloud.init(async (dates) => { if (!dates || dates.includes(puzzle?.date)) await start(); });

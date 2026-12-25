@@ -1,9 +1,6 @@
 // Pistas de actualidad: artículos más leídos y efemérides de Wikipedia (API pública, sin clave).
-import { readFileSync } from 'node:fs';
-const BLOCKED = new RegExp(`^(${readFileSync(new URL('../data/blocklist.txt', import.meta.url), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).join('|')})$`, 'i');
 const BASE = 'https://en.wikipedia.org/api/rest_v1/feed';
 const HEADERS = { 'User-Agent': 'daily-crossword-generator/1.0' };
-const SENSITIVE = /\b(kill\w*|murder\w*|dea(d|th|ths)|die[ds]?|rap(e|ist)|porn\w*|sex\w*|shoot\w*|shot|crash\w*|massacre\w*|terror\w*|genocid\w*|assault\w*|victim\w*|suicid\w*|offender|convict\w*|crimin\w*|crime\w*|bomb\w*|attack\w*|assassin\w*|execut(ed|ion)|hanged|cult|nazi\w*|holocaust|hijack\w*|abus\w*|earthquake|famine|disease|slave\w*|riot\w*|kidnap\w*|abduct\w*|disappear\w*|missing|fraudster|gangster|drug|cartel|scandal|lynch\w*|war crimes?|adult film|epstein)\b/i;
 const STOP = new Set('THE AND FOR PART TWO ONE THREE FOUR FILM SERIES SEASON LIST NEW FROM WITH INTO JUNIOR WORLD CUP CHAMPIONSHIP UNITED STATES YEAR FIRST SECOND THIRD WAR BATTLE TREATY KING SAINT KINGDOM EMPIRE REPUBLIC UNIVERSITY NATIONAL INTERNATIONAL PRESIDENT PRIME MINISTER ARMY NORTH SOUTH EAST WEST CITY CENTRAL AMERICAN BRITISH FRENCH VON VAN DER DEL MAC'.split(' '));
 
 const get = async (url) => {
@@ -19,7 +16,7 @@ const get = async (url) => {
   return null;
 };
 const ascii = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-const token = (t) => { const a = ascii(t); return a.length < 6 && a === a.toUpperCase() || BLOCKED.test(a) ? null /* siglas o bloqueadas */ : /^[A-Za-z]{3,11}$/.test(a) ? a.toUpperCase() : null; };
+const token = (t) => { const a = ascii(t); return a.length < 6 && a === a.toUpperCase() ? null /* siglas */ : /^[A-Za-z]{3,11}$/.test(a) ? a.toUpperCase() : null; };
 const isPerson = (d) => /\((born|b\.) |\(\d{4}[–-]\d{4}\)/.test(d);
 
 // 'Upcoming film' → 'upcoming film', pero 'American actor' queda igual
@@ -29,7 +26,6 @@ function fromArticle(a, common) {
   const title = a.titles?.normalized ?? '';
   const desc = a.description ?? '';
   if (!desc || desc.length > 75 || /^(List of|Deaths in|\d{4} in )/.test(title) || /disambiguation|Topics referred/i.test(desc)) return [];
-  if (SENSITIVE.test(title + ' ' + desc + ' ' + (a.extract ?? '').slice(0, 220))) return [];
   if (/^(\d{4} )?(film|television series|calendar year|month|day)$/i.test(desc)) return [];
   const clean = title.replace(/\s*\([^)]*\)$/, '');
   const parts = clean.split(/\s+/);
@@ -53,7 +49,7 @@ function fromArticle(a, common) {
 
 function fromAnniversary(ev) {
   const text = (ev.text ?? '').replace(/ ?\([^)]*(shown|depicted|pictured)\)/g, '');
-  if (text.length > 135 || SENSITIVE.test(text) || /pictured/.test(text)) return [];
+  if (text.length > 135 || /pictured/.test(text)) return [];
   const out = [];
   for (const p of ev.pages ?? []) {
     const title = (p.titles?.normalized ?? '').replace(/\s*\([^)]*\)$/, '');

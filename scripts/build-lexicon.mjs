@@ -22,16 +22,9 @@ readFileSync(freqFile, 'utf8').split('\n').forEach((l, i) => {
   if (/^[a-z]+$/.test(w)) freq.set(w, i + 1);
 });
 
-const BLOCK = new RegExp('^(' + [
-  'fuck\\w*', 'shit\\w*', 'cunt\\w*', 'bitch\\w*', 'whore\\w*', 'slut\\w*', 'nigg\\w*', 'fag\\w*', 'rap(e|es|ed|ing|ist|ists)', 'cock\\w*', 'dick\\w*', 'puss(y|ies)',
-  'penis\\w*', 'vagina\\w*', 'tit(s)?', 'boob\\w*', 'porn\\w*', 'sex\\w*', 'anal', 'anus', 'orgasm\\w*', 'erect\\w*', 'ass(es)?', 'arse\\w*', 'bastard\\w*', 'crap\\w*',
-  'piss\\w*', 'spic', 'kike', 'chink\\w*', 'gook\\w*', 'jap(s)?', 'dyke\\w*', 'queer\\w*', 'homo\\w*', 'retard\\w*', 'negro\\w*', 'coon', 'tranny', 'suicid\\w*',
-  'molest\\w*', 'incest\\w*', 'pimp\\w*', 'hooker\\w*', 'prostitut\\w*', 'masturbat\\w*', 'semen', 'sperm', 'condom\\w*', 'dildo\\w*', 'horny', 'cum', 'jerk\\w*', 'nazi\\w*',
-  'turd\\w*', 'fart\\w*', 'wank\\w*', 'slave\\w*', 'cripple\\w*', 'genital\\w*', 'testic\\w*', 'nipple\\w*', 'breast\\w*', 'rectal', 'rectum', 'screw(ing|ed)?', 'laid', 'hump\\w*',
-  'poop\\w*', 'org(y|ies)', 'grop\\w*', 'corpse\\w*', 'paw', ...readFileSync(new URL('../data/blocklist.txt', import.meta.url), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')), 'heroin', 'cocaine', 'crotch', 'whoring', 'gipsy', 'gypsy', 'midget\\w*', 'intercourse', 'seduc\\w*', 'lynch\\w*', 'behead\\w*', 'abort\\w*', 'foetus', 'brothel\\w*', 'erotic\\w*',
-].join('|') + ')$');
 const JUNK = new Set('ain bey kat lam maw nan raj meg tam tod sen sec liv bop cos hap lea lux gob mic mar tad milo ben bob ken tom rob git pap sis pas tux wen din'.split(' ')); // nombres o acepciones rarísimas
-const BADCLUE = /offensive|obscen|vulgar|slur|sexual|slang|disparag|copulat|genital|prostitut|ethnic|Negro|excrement|feces|coitus|derogatory|penis|breast|rape|suicide|intercourse|trade name|genus|trademark|unit of money|monetary unit|unit of currency|stupid|contempt|despicable|urine|urinat|defecat|buttocks|Nazi|Jews|Blacks|uterus|Soviet|Yugoslavia/i;
+// Sin filtro de temas: sólo se descartan definiciones que no sirven como pista.
+const BADCLUE = /trade name|genus|trademark|unit of money|monetary unit|unit of currency/i;
 
 const POS = { 1: 'noun', 2: 'verb', 3: 'adj', 4: 'adv', 5: 'adj' };
 
@@ -90,7 +83,7 @@ function blank(ex, form) {
 
 const lex = {};
 function add(word, base, kind, clue) {
-  if (!clue || clue.toLowerCase().split(/[^a-z]+/).includes(word) || !LEN(word) || BLOCK.test(word) || BLOCK.test(base)) return;
+  if (!clue || clue.toLowerCase().split(/[^a-z]+/).includes(word) || !LEN(word)) return;
   const W = word.toUpperCase();
   const e = (lex[W] ??= { b: base, r: freq.get(word) ?? 9999, c: [] });
   if (!e.c.some((c) => c[1] === clue)) e.c.push([kind, clue]);
@@ -104,7 +97,7 @@ const topSenses = (w, pos) => {
     .filter((s) => syn[s.pos].get(s.off)?.words.includes(w)) // descarta nombres propios
     .sort((a, b) => b.tags - a.tags).slice(0, 3);
 };
-const common = (w, max = 9000) => /^[a-z]+$/.test(w) && freq.has(w) && freq.get(w) <= max && !BLOCK.test(w);
+const common = (w, max = 9000) => /^[a-z]+$/.test(w) && freq.has(w) && freq.get(w) <= max;
 
 for (const [w, rank] of freq) {
   if (rank > MAX_RANK || !senses.has(w) || JUNK.has(w)) continue;
@@ -187,11 +180,14 @@ for (const l of read('shorts.txt')) {
   const [w, kind, clue] = l.split('|');
   lex[w] = { b: w.toLowerCase(), r: 500, c: [[kind, clue]] };
 }
-for (const l of read('culture.txt')) {
+// Lo que viene después del primer encabezado "# ---" es de 2000 en adelante (k: 2).
+let era = 1;
+for (const l of readFileSync(join(root, 'data/culture.txt'), 'utf8').split('\n').filter((l) => l.trim())) {
+  if (l.startsWith('#')) { if (l.startsWith('# ---')) era = 2; continue; }
   const [w, clue] = l.split('|');
   if (!/^[A-Z]{3,11}$/.test(w) || !clue) throw new Error('Línea inválida: ' + l);
   const e = (lex[w] ??= { b: w.toLowerCase(), r: 3000, c: [] });
-  e.k = 1;
+  e.k = Math.max(e.k ?? 0, era);
   e.c.push(['culture', clue]);
 }
 

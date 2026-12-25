@@ -81,6 +81,50 @@ dialog form button { background: var(--ink); color: #fff; padding: .6rem 1rem; b
 #readmore ul { padding-left: 1.1rem; margin-top: .4rem; }
 #readmore p { margin-top: 1rem; font-weight: 700; }
 
+[hidden] { display: none !important; }
+dialog.wide { width: min(46rem, calc(100vw - 2rem)); }
+dialog h3 { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 1.5rem 0 .5rem; }
+.month { display: flex; align-items: center; gap: .25rem; }
+.month h2 { margin: 0 auto 0 0; }
+.month button { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; border-radius: 4px; color: var(--ink); }
+.month button:hover { background: var(--pencil-soft); }
+.month button:disabled { opacity: .3; background: none; cursor: default; }
+.month svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.tiles dt { font-size: .875rem; color: var(--muted); }
+.tiles dd { margin: 0; font-size: 1.5rem; font-weight: 700; line-height: 1.2; color: var(--ink); }
+.chart { position: relative; }
+.chart svg { display: block; max-width: 100%; }
+.chart text { font: 400 .75rem "Schibsted Grotesk", Arial, sans-serif; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.chart .rule { stroke: #e3e9f3; } .chart .base { stroke: var(--line); }
+.chart .bar { fill: #2f56b8; } .chart .bar.lit { fill: var(--ink); }
+.chart .hit { fill: transparent; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: #fff; padding: .3rem .55rem; border-radius: 4px; font-size: .875rem; line-height: 1.3; white-space: nowrap; }
+.tip b, .tip span { display: block; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { text-align: left; }
+th, td { text-align: right; padding: .4rem .5rem; border-bottom: 1px solid var(--page); font-weight: 400; }
+th:first-child { text-align: left; }
+thead th { color: var(--muted); font-size: .875rem; }
+tfoot th, tfoot td { font-weight: 700; border-bottom: 0; }
+tr.me > * { background: var(--pencil-soft); font-weight: 700; }
+.rules { margin-top: 1.5rem; } .rules summary { font-weight: 500; text-decoration: underline; text-underline-offset: .2em; }
+.rules ul { padding-left: 1.1rem; margin-top: .5rem; }
+.points { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; margin-top: 1rem; font-variant-numeric: tabular-nums; }
+.points dd { margin: 0; text-align: right; }
+.points dt:last-of-type, .points dd:last-of-type { font-weight: 700; font-size: 1.25rem; color: var(--ink); border-top: 1px solid var(--line); margin-top: .3rem; padding-top: .3rem; }
+.points { column-gap: 0; }
+#login { display: grid; gap: .9rem; margin-top: .5rem; }
+#login label { display: grid; gap: .25rem; font-weight: 500; }
+#login input { font: inherit; color: inherit; padding: .6rem .7rem; border: 2px solid var(--line); border-radius: 4px; background: var(--paper); }
+#account-msg:empty, #sync:empty { display: none; }
+#account-msg { color: var(--wrong); }
+dialog button.main { background: var(--ink); color: #fff; padding: .6rem 1rem; border-radius: 4px; font-weight: 700; }
+dialog form button.link { background: none; color: var(--ink); padding: .3rem 0; font-weight: 500; text-decoration: underline; text-underline-offset: .2em; text-align: left; justify-self: start; }
+#logged { display: grid; gap: .75rem; justify-items: start; }
+#open-account { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
 @media (max-width: 1050px) {
   main { grid-template-columns: 1fr 1fr; gap: 1.5rem 1.5rem; }
   .board { grid-column: 1 / -1; width: 100%; max-width: 35rem; margin: 0 auto; }
@@ -100,7 +144,9 @@ dialog form button { background: var(--ink); color: #fff; padding: .6rem 1rem; b
   .top button, .top summary { padding: .5rem .55rem; }
   .date { margin-left: auto; }
   .tools { width: 100%; margin: 0 -.55rem; }
-  .timer { margin-right: auto; text-align: left; }
+  .timer { margin-right: auto; text-align: left; min-width: 0; }
+  .top .tools button, .top .tools summary { padding: .5rem .4rem; font-size: .95rem; flex: none; }
+  #open-account { max-width: 6rem; }
   main { padding: 0 0 1rem; grid-template-columns: 1fr; }
   .current { min-height: 4rem; }
   .current p { font-size: 1.05rem; }
