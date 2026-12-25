@@ -1,0 +1,11 @@
+{
+  "name": "eleven-crossword",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "generate": "node scripts/generate.mjs",
+    "test": "node --test"
+  }
+}

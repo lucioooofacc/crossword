@@ -1,0 +1,90 @@
+# Palabras gramaticales y cortas que WordNet no define. WORD|kind|Clue
+AND|grammar|Salt ___ pepper
+THE|grammar|English definite article
+BUT|grammar|"However", in three letters
+FOR|grammar|"Thanks ___ your help"
+NOR|grammar|Neither here ___ there
+YET|grammar|"Have you finished ___?"
+SHE|grammar|Subject pronoun for a woman
+HER|grammar|Possessive: she → ___
+HIS|grammar|Possessive: he → ___
+HIM|grammar|Object pronoun: he → ___
+ITS|grammar|Possessive: it → ___ (no apostrophe)
+OUR|grammar|Possessive: we → ___
+YOU|grammar|Second person pronoun
+THEY|grammar|Third person plural pronoun
+THEM|grammar|Object pronoun: they → ___
+THEIR|grammar|Possessive: they → ___
+MINE|grammar|"This book is ___" (belonging to me)
+OURS|grammar|"That house is ___" (belonging to us)
+YOURS|grammar|"Is this coat ___?" (belonging to you)
+HERS|grammar|"The idea was ___" (belonging to her)
+THIS|grammar|Singular of "these"
+THAT|grammar|Singular of "those"
+THESE|grammar|Plural of "this"
+THOSE|grammar|Plural of "that"
+WHAT|grammar|"___ time is it?"
+WHEN|grammar|Question word for time
+WHERE|grammar|Question word for place
+WHOSE|grammar|"___ keys are these?"
+WHICH|grammar|"___ one do you prefer?"
+WHY|grammar|Question word for reasons
+HOW|grammar|"___ are you?"
+WITH|grammar|Opposite of "without"
+FROM|grammar|"Where are you ___?"
+INTO|grammar|"She walked ___ the room"
+ONTO|grammar|"The cat jumped ___ the table"
+UPON|grammar|Once ___ a time
+UNTIL|grammar|"Wait here ___ I come back"
+SINCE|grammar|"I have lived here ___ 2010"
+WHILE|grammar|During the time that
+UNLESS|grammar|"I won't go ___ you come" (if not)
+ALTHOUGH|grammar|Despite the fact that
+BECAUSE|grammar|It answers "Why?"
+DURING|grammar|"He slept ___ the film"
+AMONG|grammar|In the middle of several things
+BETWEEN|grammar|"B" is ___ "A" and "C"
+AGAINST|grammar|Opposite of "in favour of"
+TOWARDS|grammar|In the direction of
+SHOULD|grammar|Modal verb used for advice
+WOULD|grammar|"I ___ like a coffee, please"
+COULD|grammar|Past of "can"
+MIGHT|grammar|"It ___ rain" (it is possible)
+MUST|grammar|Modal verb of obligation
+SHALL|grammar|"___ we dance?"
+ANY|grammar|"Do you have ___ questions?"
+SOME|grammar|"Would you like ___ tea?"
+OFF|grammar|Opposite of "on"
+OUT|grammar|Opposite of "in"
+WERE|verb|Past tense of "be" (you, we, they)
+WAS|verb|Past tense of "be" (I, he, she, it)
+ARE|verb|"We ___ the champions"
+HAS|verb|"She ___ a dog" (have)
+HAD|verb|Past tense of "have"
+DID|verb|Past tense of "do"
+DOES|verb|"What ___ he do for a living?"
+DOING|verb|Present participle of "do"
+BEING|verb|Present participle of "be"
+BEEN|verb|Past participle of "be"
+GONE|verb|Past participle of "go"
+WENT|verb|Past tense of "go"
+DONE|verb|Past participle of "do"
+ANYONE|grammar|"Is there ___ home?"
+EVERY|grammar|Each and ___ one
+OTHER|grammar|"On the ___ hand..."
+EACH|grammar|"They love ___ other"
+SUCH|grammar|"It was ___ a good film!"
+THAN|grammar|"She is taller ___ me"
+THEN|grammar|After that; next
+ELSE|grammar|"Anything ___?" asked the waiter
+OKAY|grammar|All right
+MRS|grammar|Title for a married woman
+ETC|grammar|"And so on" (abbr.)
+AKA|grammar|"Also known as" (abbr.)
+ASAP|grammar|"Urgently", in an office email
+FAQ|grammar|Help page with common questions (abbr.)
+DIY|grammar|Home repairs without a professional (abbr.)
+VIP|grammar|Important guest (abbr.)
+LOL|grammar|Laughter in a text message
+CEO|grammar|Head of a company (abbr.)
+PHD|grammar|Highest university degree (abbr.)

@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-22",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 1,
+   "answer": "SIR",
+   "kind": "definition",
+   "clue": "Term of address for a man"
+  },
+  {
+   "num": 4,
+   "dir": "across",
+   "row": 0,
+   "col": 7,
+   "answer": "DAH",
+   "kind": "synonym",
+   "clue": "Synonym of \"dash\""
+  },
+  {
+   "num": 7,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "SIDE",
+   "kind": "phrase",
+   "clue": "\"He never left my ___\""
+  },
+  {
+   "num": 8,
+   "dir": "across",
+   "row": 1,
+   "col": 5,
+   "answer": "SHINES",
+   "kind": "verb",
+   "clue": "He, she or it ___ (shine)"
+  },
+  {
+   "num": 11,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "AGED",
+   "kind": "phrase",
+   "clue": "\"Special arrangements were available for the ___\""
+  },
+  {
+   "num": 12,
+   "dir": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "TUGGLE",
+   "kind": "news",
+   "clue": "John ___, American football player (1961–1986)",
+   "url": "https://en.wikipedia.org/wiki/John_Tuggle"
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 3,
+   "col": 0,
+   "answer": "RNA",
+   "kind": "culture",
+   "clue": "Molecule used in some Covid vaccines, with an \"m\""
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 3,
+   "col": 4,
+   "answer": "GUT",
+   "kind": "definition",
+   "clue": "Part of the alimentary canal between the stomach and the anus"
+  },
+  {
+   "num": 15,
+   "dir": "across",
+   "row": 3,
+   "col": 8,
+   "answer": "LET",
+   "kind": "opposite",
+   "clue": "Opposite of \"prevent\""
+  },
+  {
+   "num": 16,
+   "dir": "across",
+   "row": 4,
+   "col": 0,
+   "answer": "ASLEEP",
+   "kind": "opposite",
+   "clue": "Opposite of \"awake\""
+  },
+  {
+   "num": 18,
+   "dir": "across",
+   "row": 4,
+   "col": 7,
+   "answer": "PEN",
+   "kind": "synonym",
+   "clue": "Synonym of \"write\""
+  },
+  {
+   "num": 19,
+   "dir": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "GLIDE",
+   "kind": "definition",
+   "clue": "To move smoothly and effortlessly"
+  },
+  {
+   "num": 21,
+   "dir": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "CEO",
+   "kind": "grammar",
+   "clue": "Head of a company (abbr.)"
+  },
+  {
+   "num": 23,
+   "dir": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "DEPART",
+   "kind": "definition",
+   "clue": "To move away from a place into another direction"
+  },
+  {
+   "num": 27,
+   "dir": "across",
+   "row": 7,
+   "col": 0,
+   "answer": "DON",
+   "kind": "definition",
+   "clue": "To put clothing on one's body"
+  },
+  {
+   "num": 28,
+   "dir": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "PIN",
+   "kind": "phrase",
+   "clue": "\"___ the needle to the shirt\""
+  },
+  {
+   "num": 29,
+   "dir": "across",
+   "row": 7,
+   "col": 8,
+   "answer": "BEE",
+   "kind": "definition",
+   "clue": "Any of numerous hairy-bodied insects including social and solitary species"
+  },
+  {
+   "num": 30,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "OUTFIT",
+   "kind": "definition",
+   "clue": "Any cohesive unit such as a military company"
+  },
+  {
+   "num": 32,
+   "dir": "across",
+   "row": 8,
+   "col": 7,
+   "answer": "GUNN",
+   "kind": "news",
+   "clue": "Ray ___, 2026 film by Brad Bird",
+   "url": "https://en.wikipedia.org/wiki/Ray_Gunn"
+  },
+  {
+   "num": 33,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "TREATY",
+   "kind": "synonym",
+   "clue": "Synonym of \"pact\""
+  },
+  {
+   "num": 34,
+   "dir": "across",
+   "row": 9,
+   "col": 7,
+   "answer": "USED",
+   "kind": "verb",
+   "clue": "Past tense of \"use\""
+  },
+  {
+   "num": 35,
+   "dir": "across",
+   "row": 10,
+   "col": 1,
+   "answer": "TRY",
+   "kind": "definition",
+   "clue": "To make an effort or attempt"
+  },
+  {
+   "num": 36,
+   "dir": "across",
+   "row": 10,
+   "col": 7,
+   "answer": "NEW",
+   "kind": "opposite",
+   "clue": "Opposite of \"old\""
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "SIGNS",
+   "kind": "verb",
+   "clue": "He, she or it ___ (sign)"
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "IDEAL",
+   "kind": "definition",
+   "clue": "Conforming to an ultimate standard of perfection or excellence"
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 3,
+   "answer": "RED",
+   "kind": "synonym",
+   "clue": "Cherry or ruby"
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 7,
+   "answer": "DIG",
+   "kind": "phrase",
+   "clue": "\"___ out a channel\""
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "ANGLE",
+   "kind": "definition",
+   "clue": "Space between two lines or planes that intersect"
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 9,
+   "answer": "HELEN",
+   "kind": "culture",
+   "clue": "___ of Troy"
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 1,
+   "col": 0,
+   "answer": "SARA",
+   "kind": "news",
+   "clue": "___ Duterte, Vice President of the Philippines from 2022 to 2026",
+   "url": "https://en.wikipedia.org/wiki/Sara_Duterte"
+  },
+  {
+   "num": 8,
+   "dir": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "STUPIDITY",
+   "kind": "opposite",
+   "clue": "Opposite of \"intelligence\""
+  },
+  {
+   "num": 9,
+   "dir": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "HUT",
+   "kind": "definition",
+   "clue": "Temporary military shelter"
+  },
+  {
+   "num": 10,
+   "dir": "down",
+   "row": 1,
+   "col": 10,
+   "answer": "SET",
+   "kind": "verb",
+   "clue": "Verb that doesn't change in the past, like \"cut\""
+  },
+  {
+   "num": 14,
+   "dir": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "GEL",
+   "kind": "definition",
+   "clue": "Colloid in a more solid form than a sol"
+  },
+  {
+   "num": 17,
+   "dir": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "EGO",
+   "kind": "definition",
+   "clue": "Inflated feeling of pride in your superiority to others"
+  },
+  {
+   "num": 18,
+   "dir": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "PEP",
+   "kind": "phrase",
+   "clue": "\"This tonic is guaranteed to give you more ___\""
+  },
+  {
+   "num": 20,
+   "dir": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "DEN",
+   "kind": "definition",
+   "clue": "Habitation of wild animals"
+  },
+  {
+   "num": 21,
+   "dir": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "COURT",
+   "kind": "definition",
+   "clue": "Assembly to conduct judicial business"
+  },
+  {
+   "num": 22,
+   "dir": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "ENTER",
+   "kind": "opposite",
+   "clue": "Opposite of \"exit\""
+  },
+  {
+   "num": 24,
+   "dir": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "ABUSE",
+   "kind": "phrase",
+   "clue": "\"Don't ___ the system\""
+  },
+  {
+   "num": 25,
+   "dir": "down",
+   "row": 6,
+   "col": 9,
+   "answer": "RENEW",
+   "kind": "definition",
+   "clue": "To cause to appear in a new form"
+  },
+  {
+   "num": 26,
+   "dir": "down",
+   "row": 6,
+   "col": 10,
+   "answer": "TEND",
+   "kind": "synonym",
+   "clue": "Lean or run"
+  },
+  {
+   "num": 27,
+   "dir": "down",
+   "row": 7,
+   "col": 0,
+   "answer": "DOT",
+   "kind": "synonym",
+   "clue": "Synonym of \"stud\""
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 7,
+   "col": 4,
+   "answer": "PIT",
+   "kind": "phrase",
+   "clue": "\"They dug a ___ to bury the body\""
+  },
+  {
+   "num": 31,
+   "dir": "down",
+   "row": 8,
+   "col": 3,
+   "answer": "FAY",
+   "kind": "synonym",
+   "clue": "Synonym of \"fairy\""
+  },
+  {
+   "num": 32,
+   "dir": "down",
+   "row": 8,
+   "col": 7,
+   "answer": "GUN",
+   "kind": "synonym",
+   "clue": "Synonym of \"artillery\""
+  }
+ ]
+}

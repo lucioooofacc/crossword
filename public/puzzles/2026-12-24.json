@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-24",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 1,
+   "answer": "USB",
+   "kind": "culture",
+   "clue": "Common computer port (abbr.)"
+  },
+  {
+   "num": 4,
+   "dir": "across",
+   "row": 0,
+   "col": 7,
+   "answer": "ADS",
+   "kind": "plural",
+   "clue": "Public promotion of some product or service (plural)"
+  },
+  {
+   "num": 7,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "INPUT",
+   "kind": "definition",
+   "clue": "Signal going into an electronic system"
+  },
+  {
+   "num": 9,
+   "dir": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "CREAM",
+   "kind": "phrase",
+   "clue": "\"The ___ of England's young men were killed in the Great War\""
+  },
+  {
+   "num": 11,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "NIEMI",
+   "kind": "news",
+   "clue": "Antti ___, Finnish ice hockey player (1983–2026)",
+   "url": "https://en.wikipedia.org/wiki/Antti_Niemi_(ice_hockey)"
+  },
+  {
+   "num": 12,
+   "dir": "across",
+   "row": 2,
+   "col": 6,
+   "answer": "HELLO",
+   "kind": "definition",
+   "clue": "Expression of greeting"
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 3,
+   "col": 0,
+   "answer": "TON",
+   "kind": "definition",
+   "clue": "United States unit of weight equivalent to 2000 pounds"
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 3,
+   "col": 4,
+   "answer": "NBA",
+   "kind": "culture",
+   "clue": "US basketball league (abbr.)"
+  },
+  {
+   "num": 16,
+   "dir": "across",
+   "row": 3,
+   "col": 8,
+   "answer": "TOP",
+   "kind": "definition",
+   "clue": "Upper part of anything"
+  },
+  {
+   "num": 17,
+   "dir": "across",
+   "row": 4,
+   "col": 0,
+   "answer": "ONTO",
+   "kind": "grammar",
+   "clue": "\"The cat jumped ___ the table\""
+  },
+  {
+   "num": 19,
+   "dir": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "URBAN",
+   "kind": "definition",
+   "clue": "Relating to or concerned with a city or densely populated area"
+  },
+  {
+   "num": 21,
+   "dir": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "WHITE",
+   "kind": "opposite",
+   "clue": "Opposite of \"black\""
+  },
+  {
+   "num": 23,
+   "dir": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "STEEL",
+   "kind": "definition",
+   "clue": "Alloy of iron with small amounts of carbon"
+  },
+  {
+   "num": 25,
+   "dir": "across",
+   "row": 6,
+   "col": 7,
+   "answer": "GRAB",
+   "kind": "phrase",
+   "clue": "\"___ the elevator door!\""
+  },
+  {
+   "num": 29,
+   "dir": "across",
+   "row": 7,
+   "col": 0,
+   "answer": "CEO",
+   "kind": "grammar",
+   "clue": "Head of a company (abbr.)"
+  },
+  {
+   "num": 30,
+   "dir": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "ADD",
+   "kind": "phrase",
+   "clue": "\"___ some extra plates to the dinner table\""
+  },
+  {
+   "num": 32,
+   "dir": "across",
+   "row": 7,
+   "col": 8,
+   "answer": "AGE",
+   "kind": "definition",
+   "clue": "How long something has existed"
+  },
+  {
+   "num": 33,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "ALTAR",
+   "kind": "definition",
+   "clue": "Table in Christian churches where communion is given"
+  },
+  {
+   "num": 35,
+   "dir": "across",
+   "row": 8,
+   "col": 6,
+   "answer": "UNDER",
+   "kind": "phrase",
+   "clue": "\"The ___ parts of a machine\""
+  },
+  {
+   "num": 37,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "PLANS",
+   "kind": "verb",
+   "clue": "He, she or it ___ (plan)"
+  },
+  {
+   "num": 38,
+   "dir": "across",
+   "row": 9,
+   "col": 6,
+   "answer": "GOING",
+   "kind": "news",
+   "clue": "___ postal, slang for outbursts of anger or violence",
+   "url": "https://en.wikipedia.org/wiki/Going_postal"
+  },
+  {
+   "num": 39,
+   "dir": "across",
+   "row": 10,
+   "col": 1,
+   "answer": "SLY",
+   "kind": "definition",
+   "clue": "Marked by skill in deception"
+  },
+  {
+   "num": 40,
+   "dir": "across",
+   "row": 10,
+   "col": 7,
+   "answer": "NOT",
+   "kind": "synonym",
+   "clue": "Synonym of \"non\""
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "UNION",
+   "kind": "phrase",
+   "clue": "\"You have to join the ___ in order to get a job\""
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "SPENT",
+   "kind": "verb",
+   "clue": "Past tense and participle of \"spend\""
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 3,
+   "answer": "BUM",
+   "kind": "synonym",
+   "clue": "Synonym of \"sponge\""
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 7,
+   "answer": "ARE",
+   "kind": "verb",
+   "clue": "\"We ___ the champions\""
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "DELTA",
+   "kind": "news",
+   "clue": "___ Goodrem, Australian singer-songwriter (born 1984)",
+   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 9,
+   "answer": "SALON",
+   "kind": "definition",
+   "clue": "Gallery where works of art can be displayed"
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 1,
+   "col": 0,
+   "answer": "INTO",
+   "kind": "grammar",
+   "clue": "\"She walked ___ the room\""
+  },
+  {
+   "num": 8,
+   "dir": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "TIN",
+   "kind": "culture",
+   "clue": "Metal with the symbol Sn"
+  },
+  {
+   "num": 9,
+   "dir": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "CHART",
+   "kind": "definition",
+   "clue": "Visual display of information"
+  },
+  {
+   "num": 10,
+   "dir": "down",
+   "row": 1,
+   "col": 10,
+   "answer": "MOP",
+   "kind": "phrase",
+   "clue": "\"___ the hallway now\""
+  },
+  {
+   "num": 15,
+   "dir": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "BUILD",
+   "kind": "synonym",
+   "clue": "Synonym of \"make\""
+  },
+  {
+   "num": 18,
+   "dir": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "OWE",
+   "kind": "definition",
+   "clue": "To be indebted to, in an abstract or intellectual sense"
+  },
+  {
+   "num": 20,
+   "dir": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "BEG",
+   "kind": "synonym",
+   "clue": "Synonym of \"tap\""
+  },
+  {
+   "num": 22,
+   "dir": "down",
+   "row": 5,
+   "col": 4,
+   "answer": "HEARS",
+   "kind": "verb",
+   "clue": "He, she or it ___ (hear)"
+  },
+  {
+   "num": 23,
+   "dir": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "SELLS",
+   "kind": "verb",
+   "clue": "\"She ___ her body to survive and support her drug habit\" (sell)"
+  },
+  {
+   "num": 24,
+   "dir": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "TOTAL",
+   "kind": "synonym",
+   "clue": "Number or come"
+  },
+  {
+   "num": 26,
+   "dir": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "RADIO",
+   "kind": "definition",
+   "clue": "Medium for communication"
+  },
+  {
+   "num": 27,
+   "dir": "down",
+   "row": 6,
+   "col": 9,
+   "answer": "AGENT",
+   "kind": "definition",
+   "clue": "Active and efficient cause"
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 6,
+   "col": 10,
+   "answer": "BERG",
+   "kind": "definition",
+   "clue": "Large mass of ice floating at sea"
+  },
+  {
+   "num": 29,
+   "dir": "down",
+   "row": 7,
+   "col": 0,
+   "answer": "CAP",
+   "kind": "definition",
+   "clue": "Tight-fitting headdress"
+  },
+  {
+   "num": 31,
+   "dir": "down",
+   "row": 7,
+   "col": 6,
+   "answer": "DUG",
+   "kind": "verb",
+   "clue": "Past tense and participle of \"dig\""
+  },
+  {
+   "num": 34,
+   "dir": "down",
+   "row": 8,
+   "col": 3,
+   "answer": "ANY",
+   "kind": "grammar",
+   "clue": "\"Do you have ___ questions?\""
+  },
+  {
+   "num": 36,
+   "dir": "down",
+   "row": 8,
+   "col": 7,
+   "answer": "NON",
+   "kind": "synonym",
+   "clue": "Synonym of \"not\""
+  }
+ ]
+}

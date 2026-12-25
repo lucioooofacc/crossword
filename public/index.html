@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eleven, a daily crossword in English</title>
+<meta name="description" content="A new 11×11 crossword every day: current affairs, dictionary definitions, verb forms and general knowledge.">
+<meta name="theme-color" content="#1b2f6b">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Eleven</h1>
+  <button id="open-archive" class="date" aria-haspopup="dialog"><span id="date">Loading</span></button>
+  <div class="tools">
+    <button id="timer" class="timer" aria-label="Pause timer">0:00</button>
+    <details class="menu" id="check"><summary>Check</summary><div>
+      <button data-check="letter">Letter</button><button data-check="word">Word</button><button data-check="grid">Grid</button></div></details>
+    <details class="menu" id="reveal"><summary>Reveal</summary><div>
+      <button data-reveal="letter">Letter</button><button data-reveal="word">Word</button><button data-reveal="grid">Grid</button></div></details>
+    <button id="clear">Clear</button>
+  </div>
+</header>
+
+<main>
+  <section class="board">
+    <div class="current">
+      <button id="prev" aria-label="Previous clue"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+      <p id="current" aria-live="polite"></p>
+      <button id="next" aria-label="Next clue"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button>
+    </div>
+    <div id="grid" class="grid" role="grid" aria-label="Crossword grid" tabindex="0"></div>
+    <p class="hint">Click a square twice, or press space, to change direction. Tab moves to the next clue.</p>
+    <div id="keys" class="keys" aria-label="Keyboard"></div>
+  </section>
+  <section class="clues"><h2>Across</h2><ol id="across"></ol></section>
+  <section class="clues"><h2>Down</h2><ol id="down"></ol></section>
+</main>
+
+<footer>Clues use text from <a href="https://en.wikipedia.org">Wikipedia</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) and Princeton <a href="https://wordnet.princeton.edu">WordNet</a>.</footer>
+
+<dialog id="archive" aria-labelledby="archive-title">
+  <h2 id="archive-title">Past puzzles</h2>
+  <p id="streak"></p>
+  <ul id="days"></ul>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<dialog id="done" aria-labelledby="done-title">
+  <h2 id="done-title">Solved</h2>
+  <p id="result"></p>
+  <div id="readmore"></div>
+  <form method="dialog"><button>See the grid</button></form>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

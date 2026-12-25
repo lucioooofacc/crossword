@@ -1,0 +1,406 @@
+# ANSWER|Clue — banco de cultura general escrito a mano. Se puede ampliar libremente.
+OSLO|Capital of Norway
+ROME|Capital of Italy
+LIMA|Capital of Peru
+CAIRO|Capital of Egypt
+PARIS|City of the Louvre
+TOKYO|Capital of Japan
+SEOUL|Capital of South Korea
+HANOI|Capital of Vietnam
+DELHI|New ___, capital of India
+QUITO|Capital of Ecuador
+ACCRA|Capital of Ghana
+DAKAR|Capital of Senegal
+RABAT|Capital of Morocco
+SOFIA|Capital of Bulgaria
+MINSK|Capital of Belarus
+KYIV|Capital of Ukraine
+RIGA|Capital of Latvia
+BERN|Capital of Switzerland
+DOHA|Capital of Qatar
+BAKU|Capital of Azerbaijan
+LAGOS|Largest city in Nigeria
+MILAN|Italian city famous for fashion
+VENICE|Italian city of canals
+ATHENS|Capital of Greece
+VIENNA|Capital of Austria
+LISBON|Capital of Portugal
+DUBLIN|Capital of Ireland
+LONDON|City where Big Ben stands
+MADRID|Home of the Prado Museum
+BERLIN|Its wall fell in 1989
+WARSAW|Capital of Poland
+PRAGUE|Capital of the Czech Republic
+OTTAWA|Capital of Canada
+HAVANA|Capital of Cuba
+NAIROBI|Capital of Kenya
+BOGOTA|Capital of Colombia
+SANTIAGO|Capital of Chile
+ASUNCION|Capital of Paraguay
+CARACAS|Capital of Venezuela
+CANBERRA|Capital of Australia
+BUDAPEST|Capital of Hungary
+HELSINKI|Capital of Finland
+STOCKHOLM|City where most Nobel Prizes are awarded
+BRUSSELS|Capital of Belgium
+SYDNEY|Australian city with a famous opera house
+DENVER|Capital of Colorado
+BOSTON|City of a famous 1773 tea party
+DALLAS|Texas city of the Cowboys
+MIAMI|Florida city where Lionel Messi moved in 2023
+CHICAGO|The Windy City
+SEATTLE|City of the Space Needle
+IRAN|Country once known as Persia
+IRAQ|Its capital is Baghdad
+PERU|Home of Machu Picchu
+CUBA|Largest Caribbean island
+CHAD|African country whose capital is N'Djamena
+MALI|Country of Timbuktu
+OMAN|Its capital is Muscat
+TOGO|Its capital is Lomé
+FIJI|Its capital is Suva
+LAOS|Its capital is Vientiane
+INDIA|Land of the Taj Mahal
+CHINA|Country with a famous Great Wall
+JAPAN|The Land of the Rising Sun
+EGYPT|Land of the pharaohs
+KENYA|Its capital is Nairobi
+NEPAL|Its capital is Kathmandu
+QATAR|Host of the 2022 men's World Cup
+SPAIN|Its capital is Madrid
+ITALY|Boot-shaped country
+CHILE|Long, narrow South American country
+MALTA|Its capital is Valletta
+GHANA|Its capital is Accra
+WALES|Its capital is Cardiff
+FRANCE|Its flag is blue, white and red
+BRAZIL|Most successful team in men's World Cup history
+CANADA|Country with a maple leaf on its flag
+GREECE|Birthplace of the Olympic Games
+TURKEY|Country of Istanbul, or a Christmas dinner bird
+SWEDEN|Home country of ABBA
+NORWAY|Land of fjords
+RUSSIA|Largest country in the world by area
+MEXICO|Country of the Aztecs
+ICELAND|Its capital is Reykjavik
+IRELAND|The Emerald Isle
+DENMARK|Home country of Lego
+BELGIUM|Its capital is Brussels
+CROATIA|Its capital is Zagreb
+AUSTRIA|Country where Mozart was born
+JAMAICA|Birthplace of Bob Marley
+ARGENTINA|2022 World Cup champions
+URUGUAY|Winner of the first World Cup, in 1930
+SCOTLAND|Land of kilts and Loch Ness
+PORTUGAL|Home country of Cristiano Ronaldo
+COLOMBIA|Home country of Shakira
+AUSTRALIA|Land of kangaroos
+UTAH|Its capital is Salt Lake City
+OHIO|Its capital is Columbus
+IOWA|Its capital is Des Moines
+MAINE|Easternmost US state
+TEXAS|The Lone Star State
+IDAHO|US state famous for potatoes
+NEVADA|State of Las Vegas
+HAWAII|The 50th US state
+ALASKA|Largest US state
+FLORIDA|The Sunshine State
+ARIZONA|State of the Grand Canyon
+NILE|River that flows through Cairo
+SEINE|River that crosses Paris
+RHINE|River that crosses Cologne
+TIBER|River that crosses Rome
+THAMES|River that crosses London
+DANUBE|River that crosses Vienna and Budapest
+AMAZON|River, rainforest or online shop
+ANDES|Longest mountain range on land
+ALPS|Mont Blanc's mountain range
+ETNA|Volcano in Sicily
+FUJI|Highest mountain in Japan
+EVEREST|Highest mountain above sea level
+SAHARA|Largest hot desert
+GOBI|Desert in Mongolia and China
+ERIE|One of the Great Lakes
+ASIA|Largest continent
+EUROPE|Continent of the Alps
+AFRICA|Continent of the Sahara
+PACIFIC|Largest ocean
+ATLANTIC|Ocean between Europe and America
+BALI|Popular Indonesian island
+CRETE|Largest Greek island
+CAPRI|Italian island in the Bay of Naples
+IBIZA|Spanish island known for nightlife
+MARS|The Red Planet
+VENUS|Hottest planet in the solar system
+EARTH|Third planet from the Sun
+SATURN|Planet with spectacular rings
+URANUS|Seventh planet from the Sun
+NEPTUNE|Farthest planet from the Sun
+MERCURY|Closest planet to the Sun
+JUPITER|Largest planet in the solar system
+PLUTO|Dwarf planet, or Mickey's dog
+TITAN|Saturn's largest moon
+APOLLO|Program that put people on the Moon
+NASA|US space agency
+ISS|Space station in Earth orbit (abbr.)
+ZEUS|King of the Greek gods
+HERA|Wife of Zeus
+ARES|Greek god of war
+EROS|Greek god of love
+ATHENA|Greek goddess of wisdom
+HERMES|Messenger of the Greek gods
+HADES|Greek god of the underworld
+POSEIDON|Greek god of the sea
+THOR|Norse god of thunder
+ODIN|Father of Thor
+LOKI|Trickster of Norse mythology
+ISIS|Egyptian goddess, wife of Osiris
+OSIRIS|Egyptian god of the afterlife
+ATLAS|Titan who held up the sky
+HELEN|___ of Troy
+TROY|City of the wooden horse
+SPARTA|Ancient Greek city of warriors
+HOMER|Author of the Odyssey, or Bart Simpson's father
+ILIAD|Epic poem about the Trojan War
+ODYSSEY|Epic poem about Ulysses' voyage home
+PLATO|Student of Socrates
+DARWIN|On the Origin of Species author
+NEWTON|Scientist linked with a falling apple
+EINSTEIN|He formulated the theory of relativity
+CURIE|Marie ___, winner of two Nobel Prizes
+TESLA|Serbian-American inventor Nikola
+TURING|Alan ___, father of computer science
+GALILEO|He discovered Jupiter's four largest moons
+EDISON|Thomas ___, inventor of the phonograph
+HAWKING|A Brief History of Time author Stephen
+FREUD|Father of psychoanalysis
+MARX|Karl ___, author of Das Kapital
+KANT|Critique of Pure Reason philosopher
+DANTE|Author of the Divine Comedy
+GOETHE|Author of Faust
+KAFKA|The Metamorphosis author Franz
+ORWELL|1984 author George
+AUSTEN|Pride and Prejudice author Jane
+DICKENS|Oliver Twist author Charles
+WILDE|The Picture of Dorian Gray author Oscar
+WOOLF|Mrs Dalloway author Virginia
+JOYCE|Ulysses author James
+TWAIN|Tom Sawyer author Mark
+BORGES|Argentine author of Ficciones
+TOLKIEN|The Lord of the Rings author
+ROWLING|Creator of Harry Potter
+HAMLET|He says "To be, or not to be"
+OTHELLO|Shakespeare's Moor of Venice
+MACBETH|Shakespeare's Scottish king
+ROMEO|Juliet's lover
+JULIET|Romeo's lover
+EMMA|Jane Austen novel of 1815
+DRACULA|Bram Stoker's vampire
+SHERLOCK|Detective ___ Holmes
+WATSON|Sherlock Holmes's friend
+MONET|French painter of Water Lilies
+MANET|French painter of Olympia
+DEGAS|French painter of ballerinas
+DALI|Surrealist who painted melting clocks
+KLEE|Swiss-German painter Paul
+MIRO|Catalan painter Joan
+GOYA|Spanish painter of The Third of May 1808
+PICASSO|He painted Guernica
+KAHLO|Mexican painter Frida
+WARHOL|Pop artist of the soup cans
+RODIN|Sculptor of The Thinker
+VERMEER|Girl with a Pearl Earring painter
+KLIMT|Austrian painter of The Kiss
+MUNCH|The Scream painter Edvard
+BACH|Brandenburg Concertos composer
+MOZART|The Magic Flute composer
+VERDI|Aida composer
+CHOPIN|Polish composer of nocturnes
+VIVALDI|The Four Seasons composer
+AIDA|Verdi opera set in Egypt
+CARMEN|Bizet opera set in Seville
+ABBA|Dancing Queen group
+QUEEN|Bohemian Rhapsody band
+BEATLES|Liverpool's Fab Four, with "The"
+LENNON|Imagine singer John
+BOWIE|Space Oddity singer David
+PRINCE|Purple Rain singer
+ADELE|British singer of Hello
+BONO|U2 singer
+STING|Every Breath You Take songwriter
+CHER|Believe singer
+ELTON|Rocket Man singer ___ John
+ELVIS|The King of Rock and Roll
+MARLEY|Reggae legend Bob
+MADONNA|Like a Prayer singer
+BEYONCE|Single Ladies singer
+RIHANNA|Umbrella singer
+SHAKIRA|Hips Don't Lie singer
+SWIFT|Shake It Off singer Taylor
+COLDPLAY|Yellow and Viva la Vida band
+NIRVANA|Smells Like Teen Spirit band
+TANGO|Dance born around the Río de la Plata
+SAMBA|Dance of the Rio carnival
+SALSA|Latin dance, or a spicy sauce
+MESSI|Argentina's captain at the 2022 World Cup
+PELE|Brazilian winner of three World Cups
+MARADONA|Scorer of the Hand of God goal
+NADAL|Winner of 14 French Open singles titles
+FEDERER|Swiss tennis great Roger
+SERENA|Tennis champion ___ Williams
+BOLT|Jamaican sprinter Usain
+SENNA|Brazilian Formula One champion Ayrton
+JORDAN|Chicago Bulls legend Michael
+FIFA|World football's governing body
+NBA|US basketball league (abbr.)
+NFL|Super Bowl league (abbr.)
+UEFA|Champions League organiser
+RUGBY|Sport of the All Blacks
+TENNIS|Wimbledon sport
+JUDO|Olympic martial art from Japan
+SUMO|Japanese wrestling
+GOLF|Sport with a green, a tee and a hole
+POLO|Team sport played on horseback
+OSCAR|Hollywood's golden statuette
+EMMY|Television award
+GRAMMY|Music award
+TONY|Broadway award
+ALIEN|Ridley Scott film of 1979
+JAWS|Spielberg shark film of 1975
+PSYCHO|Hitchcock film with a famous shower scene
+AVATAR|James Cameron film set on Pandora
+TITANIC|Ship that sank in 1912
+GLADIATOR|Ridley Scott film of 2000 with Russell Crowe
+CASABLANCA|Film classic with Humphrey Bogart and Ingrid Bergman
+FROZEN|Disney film with Elsa and Anna
+ELSA|Snow queen in Frozen
+NEMO|Lost clownfish in a Pixar film
+SHREK|Green ogre in a 2001 film
+DUMBO|Disney's flying elephant
+BAMBI|Disney's young deer
+SIMBA|Cub in The Lion King
+YODA|Small green Jedi master
+LEIA|Star Wars princess
+VADER|Darth ___, Star Wars villain
+BATMAN|Hero of Gotham City
+ROBIN|Batman's partner
+JOKER|Batman's laughing enemy
+HULK|Marvel hero who turns green
+FRODO|Hobbit who carries the One Ring
+GANDALF|Wizard in The Lord of the Rings
+BARBIE|Doll in a 2023 Greta Gerwig film
+FRIENDS|Sitcom with Ross, Rachel and Monica
+BART|Lisa Simpson's brother
+LISA|Mona ___
+CHAPLIN|Star of Modern Times and The Great Dictator
+HITCHCOCK|Director of Vertigo and Psycho
+SPIELBERG|Director of E.T. and Jurassic Park
+NOLAN|Oppenheimer director Christopher
+STREEP|The Devil Wears Prada actress Meryl
+BRANDO|The Godfather actor Marlon
+HANKS|Forrest Gump actor Tom
+LINCOLN|US president during the Civil War
+OBAMA|44th US president
+KENNEDY|US president elected in 1960
+CHURCHILL|British prime minister for most of World War II
+GANDHI|Leader of India's non-violent independence movement
+MANDELA|South Africa's first Black president
+CAESAR|Roman leader killed on the Ides of March
+NERO|Roman emperor during the Great Fire of 64 AD
+CLEOPATRA|Last queen of ancient Egypt
+NAPOLEON|He was defeated at Waterloo
+COLUMBUS|He reached the Americas in 1492
+MAGELLAN|His expedition was the first to sail around the world
+EVITA|Musical about Eva Perón
+LENIN|Leader of the Bolshevik Revolution
+AZTEC|Of the empire conquered by Cortés
+INCA|Of the empire centred on Cusco
+MAYA|People who built Chichen Itza
+VIKING|Old Norse sea raider
+NATO|Western military alliance founded in 1949
+UNESCO|UN agency that lists World Heritage Sites
+EURO|Currency of France and Germany
+YEN|Currency of Japan
+DOLLAR|Currency of Canada or Australia
+POUND|Currency of the United Kingdom
+RUPEE|Currency of India
+PESO|Currency of Argentina
+REAL|Currency of Brazil, or genuine
+WON|Currency of South Korea
+RUBLE|Currency of Russia
+IRON|Metal with the symbol Fe
+GOLD|Metal with the symbol Au
+SILVER|Metal with the symbol Ag
+TIN|Metal with the symbol Sn
+LEAD|Metal with the symbol Pb
+COPPER|Metal with the symbol Cu
+NEON|Gas used in bright signs
+HELIUM|Gas that fills party balloons
+OXYGEN|Gas we need to breathe
+CARBON|Element in diamonds and graphite
+HYDROGEN|Lightest chemical element
+DNA|Molecule with a double helix
+RNA|Molecule used in some Covid vaccines, with an "m"
+ATOM|It has protons and electrons
+APPLE|Company that makes the iPhone
+GOOGLE|Search engine founded by Page and Brin
+IBM|Big Blue, in computing
+WINDOWS|Microsoft operating system
+LINUX|Operating system with a penguin mascot
+ANDROID|Mobile operating system made by Google
+PYTHON|Programming language, or a large snake
+WIFI|Wireless internet connection
+EMAIL|Electronic message
+EMOJI|Smiley in a text message
+APP|Phone program
+USB|Common computer port (abbr.)
+GPS|Navigation system in your phone (abbr.)
+LEGO|Danish toy bricks
+IKEA|Swedish furniture company
+TOYOTA|Japanese car maker
+FERRARI|Italian car maker with a prancing horse
+FIAT|Italian car maker from Turin
+AUDI|German car maker with four rings
+NIKE|Company with a swoosh, or Greek goddess of victory
+SUSHI|Japanese dish with rice and often raw fish
+PASTA|Spaghetti or penne
+PIZZA|Dish from Naples
+TACO|Folded Mexican tortilla with a filling
+PAELLA|Rice dish from Valencia
+KIMCHI|Korean fermented cabbage
+BRIE|Soft French cheese
+FETA|Greek cheese
+MALBEC|Argentina's signature red wine
+SAKE|Japanese rice wine
+TEQUILA|Mexican spirit made from agave
+SCRABBLE|Board game with letter tiles
+CHESS|Game of Magnus Carlsen
+MARIO|Nintendo's famous plumber
+TETRIS|Video game of falling blocks
+ZELDA|Princess in a Nintendo series
+EASTER|Christian festival of eggs and bunnies
+HALLOWEEN|31 October celebration
+CHRISTMAS|25 December celebration
+RAMADAN|Muslim month of fasting
+DIWALI|Hindu festival of lights
+KORAN|Holy book of Islam
+TORAH|First five books of the Hebrew Bible
+ADAM|Eve's partner
+EVE|Adam's partner, or the day before
+NOAH|Builder of the ark
+ARK|Noah's boat
+MOSES|He led the Israelites out of Egypt
+SAMSON|Biblical strongman with long hair
+LOUVRE|Home of the Mona Lisa
+EIFFEL|___ Tower
+COLOSSEUM|Rome's great amphitheatre
+TAJ|___ Mahal
+BBC|British public broadcaster (abbr.)
+CIA|US intelligence agency (abbr.)
+FBI|US federal investigators (abbr.)
+WHO|UN health agency, or "which person?"
+MIT|University near Harvard (abbr.)
+OXFORD|Oldest English-speaking university
+YALE|Ivy League university in New Haven
+HARVARD|Oldest university in the US
+ETON|Boys' school where Prince William studied

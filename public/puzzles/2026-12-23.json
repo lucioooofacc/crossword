@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-23",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 0,
+   "answer": "DAD",
+   "kind": "definition",
+   "clue": "Informal term for a father"
+  },
+  {
+   "num": 4,
+   "dir": "across",
+   "row": 0,
+   "col": 4,
+   "answer": "FOR",
+   "kind": "grammar",
+   "clue": "\"Thanks ___ your help\""
+  },
+  {
+   "num": 7,
+   "dir": "across",
+   "row": 0,
+   "col": 8,
+   "answer": "PAT",
+   "kind": "synonym",
+   "clue": "Synonym of \"chuck\""
+  },
+  {
+   "num": 10,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "ERR",
+   "kind": "definition",
+   "clue": "To make a mistake or be incorrect"
+  },
+  {
+   "num": 11,
+   "dir": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "ARE",
+   "kind": "verb",
+   "clue": "\"We ___ the champions\""
+  },
+  {
+   "num": 12,
+   "dir": "across",
+   "row": 1,
+   "col": 8,
+   "answer": "ALE",
+   "kind": "definition",
+   "clue": "General name for beer made with a top fermenting yeast"
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "CEO",
+   "kind": "grammar",
+   "clue": "Head of a company (abbr.)"
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "TEA",
+   "kind": "phrase",
+   "clue": "\"Iced ___ is a cooling drink\""
+  },
+  {
+   "num": 15,
+   "dir": "across",
+   "row": 2,
+   "col": 8,
+   "answer": "GOD",
+   "kind": "synonym",
+   "clue": "Synonym of \"immortal\""
+  },
+  {
+   "num": 16,
+   "dir": "across",
+   "row": 3,
+   "col": 0,
+   "answer": "KANT",
+   "kind": "culture",
+   "clue": "Critique of Pure Reason philosopher"
+  },
+  {
+   "num": 18,
+   "dir": "across",
+   "row": 3,
+   "col": 6,
+   "answer": "STAND",
+   "kind": "opposite",
+   "clue": "Opposite of \"sit\""
+  },
+  {
+   "num": 20,
+   "dir": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "SEE",
+   "kind": "phrase",
+   "clue": "\"You have to be a good observer to ___ all the details\""
+  },
+  {
+   "num": 21,
+   "dir": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "DOWNEY",
+   "kind": "news",
+   "clue": "Robert ___ Jr., American actor (born 1965)",
+   "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr."
+  },
+  {
+   "num": 22,
+   "dir": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "SPINE",
+   "kind": "synonym",
+   "clue": "Synonym of \"back\""
+  },
+  {
+   "num": 24,
+   "dir": "across",
+   "row": 6,
+   "col": 0,
+   "answer": "STATED",
+   "kind": "verb",
+   "clue": "Past tense of \"state\""
+  },
+  {
+   "num": 27,
+   "dir": "across",
+   "row": 6,
+   "col": 7,
+   "answer": "ETC",
+   "kind": "grammar",
+   "clue": "\"And so on\" (abbr.)"
+  },
+  {
+   "num": 30,
+   "dir": "across",
+   "row": 7,
+   "col": 0,
+   "answer": "HOUSE",
+   "kind": "anniversary",
+   "clue": "On this day in 1783: George Washington resigned as commander-in-chief of the Continental Army at the Maryland State ___ in Annapolis",
+   "url": "https://en.wikipedia.org/wiki/Maryland_State_House"
+  },
+  {
+   "num": 31,
+   "dir": "across",
+   "row": 7,
+   "col": 7,
+   "answer": "TEAM",
+   "kind": "definition",
+   "clue": "Cooperative unit"
+  },
+  {
+   "num": 33,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "OWN",
+   "kind": "phrase",
+   "clue": "\"For your ___ use\""
+  },
+  {
+   "num": 34,
+   "dir": "across",
+   "row": 8,
+   "col": 4,
+   "answer": "LIT",
+   "kind": "verb",
+   "clue": "Past tense and participle of \"light\""
+  },
+  {
+   "num": 37,
+   "dir": "across",
+   "row": 8,
+   "col": 8,
+   "answer": "SKY",
+   "kind": "definition",
+   "clue": "Atmosphere and outer space as viewed from the earth"
+  },
+  {
+   "num": 38,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "WET",
+   "kind": "phrase",
+   "clue": "\"A ___ bathing suit\""
+  },
+  {
+   "num": 39,
+   "dir": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "EVE",
+   "kind": "culture",
+   "clue": "Adam's partner, or the day before"
+  },
+  {
+   "num": 40,
+   "dir": "across",
+   "row": 9,
+   "col": 8,
+   "answer": "LET",
+   "kind": "synonym",
+   "clue": "Allow or permit"
+  },
+  {
+   "num": 41,
+   "dir": "across",
+   "row": 10,
+   "col": 0,
+   "answer": "SLY",
+   "kind": "synonym",
+   "clue": "Cunning or slick"
+  },
+  {
+   "num": 42,
+   "dir": "across",
+   "row": 10,
+   "col": 4,
+   "answer": "DYE",
+   "kind": "phrase",
+   "clue": "\"Please ___ these shoes\""
+  },
+  {
+   "num": 43,
+   "dir": "across",
+   "row": 10,
+   "col": 8,
+   "answer": "ASH",
+   "kind": "definition",
+   "clue": "Residue that remains when something is burned"
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 0,
+   "answer": "DECK",
+   "kind": "definition",
+   "clue": "Street name for a packet of illegal drugs"
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "AREAS",
+   "kind": "plural",
+   "clue": "Particular geographical region of indefinite boundary (plural)"
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "DRONE",
+   "kind": "definition",
+   "clue": "Unchanging intonation"
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 4,
+   "answer": "FAT",
+   "kind": "phrase",
+   "clue": "\"He hadn't remembered how ___ she was\""
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 5,
+   "answer": "ORE",
+   "kind": "definition",
+   "clue": "Mineral that contains metal that is valuable enough to be mined"
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 6,
+   "answer": "REASON",
+   "kind": "phrase",
+   "clue": "\"The ___ that war was declared\""
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "PAGAN",
+   "kind": "definition",
+   "clue": "Person who does not acknowledge your god"
+  },
+  {
+   "num": 8,
+   "dir": "down",
+   "row": 0,
+   "col": 9,
+   "answer": "ALONE",
+   "kind": "synonym",
+   "clue": "Synonym of \"solo\""
+  },
+  {
+   "num": 9,
+   "dir": "down",
+   "row": 0,
+   "col": 10,
+   "answer": "TEDDY",
+   "kind": "definition",
+   "clue": "Plaything consisting of a child's toy bear"
+  },
+  {
+   "num": 17,
+   "dir": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "TESTS",
+   "kind": "verb",
+   "clue": "He, she or it ___ (test)"
+  },
+  {
+   "num": 19,
+   "dir": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "TWEET",
+   "kind": "definition",
+   "clue": "Weak chirping sound as of a small bird"
+  },
+  {
+   "num": 21,
+   "dir": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "DID",
+   "kind": "verb",
+   "clue": "Past tense of \"do\""
+  },
+  {
+   "num": 23,
+   "dir": "down",
+   "row": 5,
+   "col": 4,
+   "answer": "PEELED",
+   "kind": "synonym",
+   "clue": "Synonym of \"raw\""
+  },
+  {
+   "num": 24,
+   "dir": "down",
+   "row": 6,
+   "col": 0,
+   "answer": "SHOWS",
+   "kind": "verb",
+   "clue": "He, she or it ___ (show)"
+  },
+  {
+   "num": 25,
+   "dir": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "TOWEL",
+   "kind": "definition",
+   "clue": "Rectangular piece of absorbent cloth for drying or wiping"
+  },
+  {
+   "num": 26,
+   "dir": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "AUNTY",
+   "kind": "definition",
+   "clue": "Sister of your father or mother"
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "TESLA",
+   "kind": "culture",
+   "clue": "Serbian-American inventor Nikola"
+  },
+  {
+   "num": 29,
+   "dir": "down",
+   "row": 6,
+   "col": 9,
+   "answer": "CAKES",
+   "kind": "plural",
+   "clue": "Block of solid substance (plural)"
+  },
+  {
+   "num": 32,
+   "dir": "down",
+   "row": 7,
+   "col": 10,
+   "answer": "MYTH",
+   "kind": "definition",
+   "clue": "Traditional story accepted as history"
+  },
+  {
+   "num": 35,
+   "dir": "down",
+   "row": 8,
+   "col": 5,
+   "answer": "IVY",
+   "kind": "definition",
+   "clue": "Old World vine with lobed evergreen leaves and black berrylike fruits"
+  },
+  {
+   "num": 36,
+   "dir": "down",
+   "row": 8,
+   "col": 6,
+   "answer": "TEE",
+   "kind": "phrase",
+   "clue": "\"They were waiting on the first ___\""
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-21",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 0,
+   "answer": "ALL",
+   "kind": "phrase",
+   "clue": "\"Ate ___ the food\""
+  },
+  {
+   "num": 4,
+   "dir": "across",
+   "row": 0,
+   "col": 4,
+   "answer": "RAT",
+   "kind": "definition",
+   "clue": "Any of various long-tailed rodents similar to but larger than a mouse"
+  },
+  {
+   "num": 7,
+   "dir": "across",
+   "row": 0,
+   "col": 8,
+   "answer": "SUE",
+   "kind": "definition",
+   "clue": "To institute legal proceedings against"
+  },
+  {
+   "num": 10,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "DIE",
+   "kind": "synonym",
+   "clue": "Exit or pass"
+  },
+  {
+   "num": 11,
+   "dir": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "EAR",
+   "kind": "definition",
+   "clue": "Sense organ for hearing and equilibrium"
+  },
+  {
+   "num": 12,
+   "dir": "across",
+   "row": 1,
+   "col": 8,
+   "answer": "ANT",
+   "kind": "definition",
+   "clue": "Social insect living in organized colonies"
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "AKA",
+   "kind": "grammar",
+   "clue": "\"Also known as\" (abbr.)"
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "CHAPLIN",
+   "kind": "culture",
+   "clue": "Star of Modern Times and The Great Dictator"
+  },
+  {
+   "num": 16,
+   "dir": "across",
+   "row": 3,
+   "col": 0,
+   "answer": "MESSI",
+   "kind": "culture",
+   "clue": "Argentina's captain at the 2022 World Cup"
+  },
+  {
+   "num": 18,
+   "dir": "across",
+   "row": 3,
+   "col": 6,
+   "answer": "PASTA",
+   "kind": "culture",
+   "clue": "Spaghetti or penne"
+  },
+  {
+   "num": 19,
+   "dir": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "STEPS",
+   "kind": "synonym",
+   "clue": "Synonym of \"stairs\""
+  },
+  {
+   "num": 21,
+   "dir": "across",
+   "row": 4,
+   "col": 7,
+   "answer": "RAY",
+   "kind": "news",
+   "clue": "___ Gunn, 2026 film by Brad Bird",
+   "url": "https://en.wikipedia.org/wiki/Ray_Gunn"
+  },
+  {
+   "num": 22,
+   "dir": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "CEASE",
+   "kind": "definition",
+   "clue": "To have an end, in a temporal, spatial, or quantitative sense"
+  },
+  {
+   "num": 24,
+   "dir": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "FAR",
+   "kind": "phrase",
+   "clue": "\"Felt ___ worse than yesterday\""
+  },
+  {
+   "num": 26,
+   "dir": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "DENSE",
+   "kind": "synonym",
+   "clue": "Synonym of \"heavy\""
+  },
+  {
+   "num": 29,
+   "dir": "across",
+   "row": 7,
+   "col": 0,
+   "answer": "RISEN",
+   "kind": "verb",
+   "clue": "Past participle of \"rise\""
+  },
+  {
+   "num": 31,
+   "dir": "across",
+   "row": 7,
+   "col": 6,
+   "answer": "ATLAS",
+   "kind": "culture",
+   "clue": "Titan who held up the sky"
+  },
+  {
+   "num": 33,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "INSTANT",
+   "kind": "definition",
+   "clue": "Particular point in time"
+  },
+  {
+   "num": 35,
+   "dir": "across",
+   "row": 8,
+   "col": 8,
+   "answer": "AGO",
+   "kind": "phrase",
+   "clue": "\"Sixty years ___ my grandfather came to the U.S.\""
+  },
+  {
+   "num": 36,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "GEE",
+   "kind": "definition",
+   "clue": "Unit of force equal to the force exerted by gravity"
+  },
+  {
+   "num": 37,
+   "dir": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "DUE",
+   "kind": "phrase",
+   "clue": "\"Give the devil his ___\""
+  },
+  {
+   "num": 38,
+   "dir": "across",
+   "row": 9,
+   "col": 8,
+   "answer": "TEA",
+   "kind": "phrase",
+   "clue": "\"Iced ___ is a cooling drink\""
+  },
+  {
+   "num": 39,
+   "dir": "across",
+   "row": 10,
+   "col": 0,
+   "answer": "ART",
+   "kind": "phrase",
+   "clue": "\"___ does not need to be innovative to be good\""
+  },
+  {
+   "num": 40,
+   "dir": "across",
+   "row": 10,
+   "col": 4,
+   "answer": "AND",
+   "kind": "grammar",
+   "clue": "Salt ___ pepper"
+  },
+  {
+   "num": 41,
+   "dir": "across",
+   "row": 10,
+   "col": 8,
+   "answer": "ERR",
+   "kind": "synonym",
+   "clue": "Stray or drift"
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 0,
+   "answer": "ADAM",
+   "kind": "culture",
+   "clue": "Eve's partner"
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "LIKES",
+   "kind": "verb",
+   "clue": "He, she or it ___ (like)"
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "LEAST",
+   "kind": "opposite",
+   "clue": "Opposite of \"most\""
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 4,
+   "answer": "RECIPE",
+   "kind": "definition",
+   "clue": "Directions for making something"
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 5,
+   "answer": "AAH",
+   "kind": "synonym",
+   "clue": "Synonym of \"ooh\""
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 6,
+   "answer": "TRAP",
+   "kind": "definition",
+   "clue": "Device in which something can be caught and penned"
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "SALSA",
+   "kind": "culture",
+   "clue": "Latin dance, or a spicy sauce"
+  },
+  {
+   "num": 8,
+   "dir": "down",
+   "row": 0,
+   "col": 9,
+   "answer": "UNITY",
+   "kind": "phrase",
+   "clue": "\"He took measures to insure the territorial ___ of Croatia\""
+  },
+  {
+   "num": 9,
+   "dir": "down",
+   "row": 0,
+   "col": 10,
+   "answer": "ETNA",
+   "kind": "culture",
+   "clue": "Volcano in Sicily"
+  },
+  {
+   "num": 15,
+   "dir": "down",
+   "row": 2,
+   "col": 7,
+   "answer": "PARENT",
+   "kind": "opposite",
+   "clue": "Opposite of \"child\""
+  },
+  {
+   "num": 17,
+   "dir": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "SECRET",
+   "kind": "news",
+   "clue": "Avengers: ___ Wars, upcoming Marvel Studios film",
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+  },
+  {
+   "num": 20,
+   "dir": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "SAD",
+   "kind": "opposite",
+   "clue": "Opposite of \"glad\""
+  },
+  {
+   "num": 23,
+   "dir": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "SEATED",
+   "kind": "opposite",
+   "clue": "Opposite of \"standing\""
+  },
+  {
+   "num": 24,
+   "dir": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "FINER",
+   "kind": "definition",
+   "clue": "Greater in quality or excellence"
+  },
+  {
+   "num": 25,
+   "dir": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "ASSET",
+   "kind": "definition",
+   "clue": "Useful or valuable quality"
+  },
+  {
+   "num": 27,
+   "dir": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "SLATE",
+   "kind": "definition",
+   "clue": "To designate or schedule"
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 6,
+   "col": 9,
+   "answer": "EAGER",
+   "kind": "phrase",
+   "clue": "\"___ to travel abroad\""
+  },
+  {
+   "num": 29,
+   "dir": "down",
+   "row": 7,
+   "col": 0,
+   "answer": "RIGA",
+   "kind": "culture",
+   "clue": "Capital of Latvia"
+  },
+  {
+   "num": 30,
+   "dir": "down",
+   "row": 7,
+   "col": 4,
+   "answer": "NADA",
+   "kind": "synonym",
+   "clue": "Nothing or zero"
+  },
+  {
+   "num": 32,
+   "dir": "down",
+   "row": 7,
+   "col": 10,
+   "answer": "SOAR",
+   "kind": "synonym",
+   "clue": "Synonym of \"zoom\""
+  },
+  {
+   "num": 34,
+   "dir": "down",
+   "row": 8,
+   "col": 5,
+   "answer": "NUN",
+   "kind": "definition",
+   "clue": "Woman religious"
+  }
+ ]
+}
