@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-28",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 1,
+   "answer": "HALL",
+   "kind": "phrase",
+   "clue": "\"The elevators were at the end of the ___\""
+  },
+  {
+   "num": 5,
+   "dir": "across",
+   "row": 0,
+   "col": 7,
+   "answer": "NFT",
+   "kind": "culture",
+   "clue": "Digital collectible that boomed in 2021 (abbr.)"
+  },
+  {
+   "num": 8,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "SODIUM",
+   "kind": "definition",
+   "clue": "Silvery soft waxy metallic element of the alkali metal group"
+  },
+  {
+   "num": 10,
+   "dir": "across",
+   "row": 1,
+   "col": 7,
+   "answer": "FROG",
+   "kind": "synonym",
+   "clue": "Synonym of \"toad\""
+  },
+  {
+   "num": 12,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "APIECE",
+   "kind": "synonym",
+   "clue": "Synonym of \"each\""
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 2,
+   "col": 7,
+   "answer": "LIMA",
+   "kind": "culture",
+   "clue": "Capital of Peru"
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 3,
+   "col": 0,
+   "answer": "PEE",
+   "kind": "definition",
+   "clue": "To eliminate urine"
+  },
+  {
+   "num": 15,
+   "dir": "across",
+   "row": 3,
+   "col": 4,
+   "answer": "ACT",
+   "kind": "synonym",
+   "clue": "Synonym of \"move\""
+  },
+  {
+   "num": 17,
+   "dir": "across",
+   "row": 3,
+   "col": 8,
+   "answer": "AMY",
+   "kind": "culture",
+   "clue": "Rehab singer ___ Winehouse"
+  },
+  {
+   "num": 18,
+   "dir": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "DUA",
+   "kind": "culture",
+   "clue": "Levitating singer ___ Lipa"
+  },
+  {
+   "num": 20,
+   "dir": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "HARRY",
+   "kind": "news",
+   "clue": "___ Potter, HBO fantasy television series",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+  },
+  {
+   "num": 22,
+   "dir": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "LEARN",
+   "kind": "definition",
+   "clue": "To get to know or become aware of, usually accidentally"
+  },
+  {
+   "num": 24,
+   "dir": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "MILAN",
+   "kind": "culture",
+   "clue": "Italian city famous for fashion"
+  },
+  {
+   "num": 26,
+   "dir": "across",
+   "row": 6,
+   "col": 7,
+   "answer": "ASS",
+   "kind": "definition",
+   "clue": "Fleshy part of the human body that you sit on"
+  },
+  {
+   "num": 29,
+   "dir": "across",
+   "row": 7,
+   "col": 0,
+   "answer": "PIN",
+   "kind": "synonym",
+   "clue": "Synonym of \"trap\""
+  },
+  {
+   "num": 30,
+   "dir": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "TIN",
+   "kind": "definition",
+   "clue": "Silvery malleable metallic element that resists corrosion"
+  },
+  {
+   "num": 32,
+   "dir": "across",
+   "row": 7,
+   "col": 8,
+   "answer": "TWO",
+   "kind": "definition",
+   "clue": "Being one more than one"
+  },
+  {
+   "num": 34,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "UNDO",
+   "kind": "phrase",
+   "clue": "\"I wish I could ___ my actions\""
+  },
+  {
+   "num": 36,
+   "dir": "across",
+   "row": 8,
+   "col": 5,
+   "answer": "COPIED",
+   "kind": "verb",
+   "clue": "Past tense of \"copy\""
+  },
+  {
+   "num": 38,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "PAIR",
+   "kind": "definition",
+   "clue": "Two items of the same kind"
+  },
+  {
+   "num": 39,
+   "dir": "across",
+   "row": 9,
+   "col": 5,
+   "answer": "SAILED",
+   "kind": "verb",
+   "clue": "\"We ___ the Atlantic\" (sail)"
+  },
+  {
+   "num": 40,
+   "dir": "across",
+   "row": 10,
+   "col": 1,
+   "answer": "JAB",
+   "kind": "synonym",
+   "clue": "Stab or poke"
+  },
+  {
+   "num": 41,
+   "dir": "across",
+   "row": 10,
+   "col": 6,
+   "answer": "HELP",
+   "kind": "news",
+   "clue": "Signal for ___, covert gesture to indicate domestic violence",
+   "url": "https://en.wikipedia.org/wiki/Signal_for_Help"
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "HOPED",
+   "kind": "verb",
+   "clue": "Past tense of \"hop\""
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "ADIEU",
+   "kind": "definition",
+   "clue": "Farewell remark"
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 3,
+   "answer": "LIE",
+   "kind": "opposite",
+   "clue": "Opposite of \"stand\""
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 4,
+   "answer": "LUCA",
+   "kind": "culture",
+   "clue": "Pixar film of 2021 set on the Italian coast"
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 7,
+   "answer": "NFL",
+   "kind": "culture",
+   "clue": "Super Bowl league (abbr.)"
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "FRIAR",
+   "kind": "definition",
+   "clue": "Male member of a religious order that originally relied solely on alms"
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 0,
+   "col": 9,
+   "answer": "TOMMY",
+   "kind": "news",
+   "clue": "___ DeVito, NFL quarterback (born 1998)",
+   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
+  },
+  {
+   "num": 8,
+   "dir": "down",
+   "row": 1,
+   "col": 0,
+   "answer": "SAP",
+   "kind": "synonym",
+   "clue": "Synonym of \"tire\""
+  },
+  {
+   "num": 9,
+   "dir": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "MECHANICS",
+   "kind": "phrase",
+   "clue": "\"The ___ of prose style\""
+  },
+  {
+   "num": 11,
+   "dir": "down",
+   "row": 1,
+   "col": 10,
+   "answer": "GAY",
+   "kind": "phrase",
+   "clue": "\"A ___ sunny room\""
+  },
+  {
+   "num": 16,
+   "dir": "down",
+   "row": 3,
+   "col": 6,
+   "answer": "TAR",
+   "kind": "definition",
+   "clue": "Any of various dark heavy viscid substances obtained as a residue"
+  },
+  {
+   "num": 19,
+   "dir": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "ALL",
+   "kind": "opposite",
+   "clue": "Opposite of \"some\""
+  },
+  {
+   "num": 21,
+   "dir": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "RNA",
+   "kind": "culture",
+   "clue": "Molecule used in some Covid vaccines, with an \"m\""
+  },
+  {
+   "num": 23,
+   "dir": "down",
+   "row": 5,
+   "col": 4,
+   "answer": "EAT",
+   "kind": "definition",
+   "clue": "To take in solid food"
+  },
+  {
+   "num": 24,
+   "dir": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "MINAJ",
+   "kind": "culture",
+   "clue": "Super Bass rapper Nicki"
+  },
+  {
+   "num": 25,
+   "dir": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "INDIA",
+   "kind": "news",
+   "clue": "National Payments Corporation of ___, Indian public sector company",
+   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+  },
+  {
+   "num": 27,
+   "dir": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "STILL",
+   "kind": "phrase",
+   "clue": "\"Will you ___ love me when we're old and grey?\""
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 6,
+   "col": 9,
+   "answer": "SWEEP",
+   "kind": "synonym",
+   "clue": "Synonym of \"sail\""
+  },
+  {
+   "num": 29,
+   "dir": "down",
+   "row": 7,
+   "col": 0,
+   "answer": "PUP",
+   "kind": "definition",
+   "clue": "Young of any of various canines such as a dog or wolf"
+  },
+  {
+   "num": 31,
+   "dir": "down",
+   "row": 7,
+   "col": 6,
+   "answer": "NOAH",
+   "kind": "culture",
+   "clue": "Builder of the ark"
+  },
+  {
+   "num": 33,
+   "dir": "down",
+   "row": 7,
+   "col": 10,
+   "answer": "ODD",
+   "kind": "opposite",
+   "clue": "Opposite of \"even\""
+  },
+  {
+   "num": 35,
+   "dir": "down",
+   "row": 8,
+   "col": 3,
+   "answer": "ORB",
+   "kind": "definition",
+   "clue": "Ball-shaped capsule containing the vertebrate eye"
+  },
+  {
+   "num": 37,
+   "dir": "down",
+   "row": 8,
+   "col": 7,
+   "answer": "PIE",
+   "kind": "definition",
+   "clue": "Dish baked in pastry-lined pan often with a pastry top"
+  }
+ ]
+}
