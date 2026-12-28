@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-29",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 0,
+   "answer": "MASK",
+   "kind": "phrase",
+   "clue": "\"No ___ could conceal his ignorance\""
+  },
+  {
+   "num": 5,
+   "dir": "across",
+   "row": 0,
+   "col": 6,
+   "answer": "BUD",
+   "kind": "definition",
+   "clue": "Partially opened flower"
+  },
+  {
+   "num": 8,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "ASHES",
+   "kind": "plural",
+   "clue": "Residue that remains when something is burned (plural)"
+  },
+  {
+   "num": 10,
+   "dir": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "ARROW",
+   "kind": "definition",
+   "clue": "Mark to indicate a direction or relation"
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "SKANK",
+   "kind": "synonym",
+   "clue": "Synonym of \"filth\""
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 2,
+   "col": 6,
+   "answer": "SNAPE",
+   "kind": "culture",
+   "clue": "Potions teacher at Hogwarts"
+  },
+  {
+   "num": 15,
+   "dir": "across",
+   "row": 3,
+   "col": 0,
+   "answer": "HER",
+   "kind": "culture",
+   "clue": "Spike Jonze film of 2013 about falling in love with an AI"
+  },
+  {
+   "num": 16,
+   "dir": "across",
+   "row": 3,
+   "col": 4,
+   "answer": "ISS",
+   "kind": "culture",
+   "clue": "Space station in Earth orbit (abbr.)"
+  },
+  {
+   "num": 18,
+   "dir": "across",
+   "row": 3,
+   "col": 8,
+   "answer": "MET",
+   "kind": "verb",
+   "clue": "Past tense and participle of \"meet\""
+  },
+  {
+   "num": 19,
+   "dir": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "DEALT",
+   "kind": "verb",
+   "clue": "Past tense and participle of \"deal\""
+  },
+  {
+   "num": 21,
+   "dir": "across",
+   "row": 4,
+   "col": 7,
+   "answer": "FAN",
+   "kind": "synonym",
+   "clue": "Synonym of \"lover\""
+  },
+  {
+   "num": 22,
+   "dir": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "CLOSE",
+   "kind": "phrase",
+   "clue": "\"A ___ formation of ships\""
+  },
+  {
+   "num": 24,
+   "dir": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "GOT",
+   "kind": "verb",
+   "clue": "\"She ___ a lot of paintings from her uncle\" (get)"
+  },
+  {
+   "num": 26,
+   "dir": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "CHESS",
+   "kind": "culture",
+   "clue": "Game of Magnus Carlsen"
+  },
+  {
+   "num": 29,
+   "dir": "across",
+   "row": 7,
+   "col": 0,
+   "answer": "ALL",
+   "kind": "phrase",
+   "clue": "\"___ parties are welcome\""
+  },
+  {
+   "num": 30,
+   "dir": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "OKA",
+   "kind": "news",
+   "clue": "Aakasamlo ___ Tara, 2026 Indian film by Pavan Sadineni",
+   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+  },
+  {
+   "num": 31,
+   "dir": "across",
+   "row": 7,
+   "col": 8,
+   "answer": "POP",
+   "kind": "synonym",
+   "clue": "Synonym of \"start\""
+  },
+  {
+   "num": 33,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "PEDAL",
+   "kind": "phrase",
+   "clue": "\"The word for a ___ extremity is `foot'\""
+  },
+  {
+   "num": 35,
+   "dir": "across",
+   "row": 8,
+   "col": 6,
+   "answer": "WHINE",
+   "kind": "definition",
+   "clue": "To talk in a tearful manner"
+  },
+  {
+   "num": 37,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "PEETA",
+   "kind": "culture",
+   "clue": "Katniss's baker in The Hunger Games"
+  },
+  {
+   "num": 38,
+   "dir": "across",
+   "row": 9,
+   "col": 6,
+   "answer": "NOKIA",
+   "kind": "culture",
+   "clue": "Finnish maker of the indestructible 3310"
+  },
+  {
+   "num": 39,
+   "dir": "across",
+   "row": 10,
+   "col": 2,
+   "answer": "REF",
+   "kind": "definition",
+   "clue": "Chief official who is expected to ensure fair play"
+  },
+  {
+   "num": 40,
+   "dir": "across",
+   "row": 10,
+   "col": 7,
+   "answer": "PECK",
+   "kind": "definition",
+   "clue": "To hit lightly with a picking motion"
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 0,
+   "answer": "MASH",
+   "kind": "definition",
+   "clue": "To compress with violence, out of natural shape or condition"
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "ASKED",
+   "kind": "verb",
+   "clue": "\"She ___ him for a loan\" (ask)"
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "SHARE",
+   "kind": "phrase",
+   "clue": "\"Our children ___ a love of music\""
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 3,
+   "answer": "KEN",
+   "kind": "culture",
+   "clue": "Barbie's boyfriend"
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 6,
+   "answer": "BASS",
+   "kind": "definition",
+   "clue": "Lowest part of the musical range"
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 7,
+   "answer": "URN",
+   "kind": "definition",
+   "clue": "Large vase that usually has a pedestal or feet"
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "DRAMA",
+   "kind": "definition",
+   "clue": "Episode that is turbulent or highly emotional"
+  },
+  {
+   "num": 9,
+   "dir": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "SKILL",
+   "kind": "synonym",
+   "clue": "Synonym of \"science\""
+  },
+  {
+   "num": 11,
+   "dir": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "OPEN",
+   "kind": "news",
+   "clue": "Jumanji: ___ World, 2026 film by Jake Kasdan",
+   "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World"
+  },
+  {
+   "num": 12,
+   "dir": "down",
+   "row": 1,
+   "col": 10,
+   "answer": "WET",
+   "kind": "opposite",
+   "clue": "Opposite of \"dry\""
+  },
+  {
+   "num": 17,
+   "dir": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "STOCK",
+   "kind": "phrase",
+   "clue": "\"He owns a controlling share of the company's ___\""
+  },
+  {
+   "num": 20,
+   "dir": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "ACT",
+   "kind": "phrase",
+   "clue": "\"Think before you ___\""
+  },
+  {
+   "num": 21,
+   "dir": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "FEE",
+   "kind": "definition",
+   "clue": "Fixed charge for a privilege or for professional services"
+  },
+  {
+   "num": 23,
+   "dir": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "SHAWN",
+   "kind": "culture",
+   "clue": "Stitches singer ___ Mendes"
+  },
+  {
+   "num": 24,
+   "dir": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "GLEE",
+   "kind": "culture",
+   "clue": "Musical series about a high school choir"
+  },
+  {
+   "num": 25,
+   "dir": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "OLDER",
+   "kind": "definition",
+   "clue": "Advanced in years"
+  },
+  {
+   "num": 27,
+   "dir": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "SPIKE",
+   "kind": "definition",
+   "clue": "Transient variation in voltage or current"
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 6,
+   "col": 9,
+   "answer": "SONIC",
+   "kind": "culture",
+   "clue": "Sega's blue hedgehog"
+  },
+  {
+   "num": 29,
+   "dir": "down",
+   "row": 7,
+   "col": 0,
+   "answer": "APP",
+   "kind": "culture",
+   "clue": "Phone program"
+  },
+  {
+   "num": 30,
+   "dir": "down",
+   "row": 7,
+   "col": 4,
+   "answer": "OLAF",
+   "kind": "culture",
+   "clue": "Snowman in Disney's Frozen"
+  },
+  {
+   "num": 32,
+   "dir": "down",
+   "row": 7,
+   "col": 10,
+   "answer": "PEAK",
+   "kind": "phrase",
+   "clue": "\"Summer was at its ___\""
+  },
+  {
+   "num": 34,
+   "dir": "down",
+   "row": 8,
+   "col": 3,
+   "answer": "ATE",
+   "kind": "verb",
+   "clue": "Past tense of \"eat\""
+  },
+  {
+   "num": 36,
+   "dir": "down",
+   "row": 8,
+   "col": 7,
+   "answer": "HOP",
+   "kind": "definition",
+   "clue": "To jump lightly"
+  }
+ ]
+}
