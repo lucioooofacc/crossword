@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-31",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 0,
+   "answer": "ALPS",
+   "kind": "culture",
+   "clue": "Mont Blanc's mountain range"
+  },
+  {
+   "num": 5,
+   "dir": "across",
+   "row": 0,
+   "col": 6,
+   "answer": "ARMS",
+   "kind": "definition",
+   "clue": "Weapons considered collectively"
+  },
+  {
+   "num": 9,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "SIRI",
+   "kind": "culture",
+   "clue": "Apple's voice assistant"
+  },
+  {
+   "num": 10,
+   "dir": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "WOOLF",
+   "kind": "culture",
+   "clue": "Mrs Dalloway author Virginia"
+  },
+  {
+   "num": 12,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "AFAR",
+   "kind": "definition",
+   "clue": "At or from or to a great distance"
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "POTTER",
+   "kind": "news",
+   "clue": "Harry ___, HBO fantasy television series",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 3,
+   "col": 0,
+   "answer": "PET",
+   "kind": "definition",
+   "clue": "To stroke or caress gently"
+  },
+  {
+   "num": 15,
+   "dir": "across",
+   "row": 3,
+   "col": 4,
+   "answer": "ALL",
+   "kind": "phrase",
+   "clue": "\"We sat up ___ night\""
+  },
+  {
+   "num": 16,
+   "dir": "across",
+   "row": 3,
+   "col": 8,
+   "answer": "TEE",
+   "kind": "phrase",
+   "clue": "\"They were waiting on the first ___\""
+  },
+  {
+   "num": 17,
+   "dir": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "TALE",
+   "kind": "definition",
+   "clue": "Trivial lie"
+  },
+  {
+   "num": 19,
+   "dir": "across",
+   "row": 4,
+   "col": 7,
+   "answer": "ROPE",
+   "kind": "definition",
+   "clue": "Strong line"
+  },
+  {
+   "num": 20,
+   "dir": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "PEAKY",
+   "kind": "culture",
+   "clue": "Birmingham gangster series, ___ Blinders"
+  },
+  {
+   "num": 22,
+   "dir": "across",
+   "row": 6,
+   "col": 0,
+   "answer": "REST",
+   "kind": "phrase",
+   "clue": "\"He threw away the ___\""
+  },
+  {
+   "num": 25,
+   "dir": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "SEEK",
+   "kind": "synonym",
+   "clue": "Synonym of \"search\""
+  },
+  {
+   "num": 27,
+   "dir": "across",
+   "row": 7,
+   "col": 0,
+   "answer": "ART",
+   "kind": "definition",
+   "clue": "Creation of beautiful or significant things"
+  },
+  {
+   "num": 28,
+   "dir": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "MEN",
+   "kind": "synonym",
+   "clue": "Synonym of \"hands\""
+  },
+  {
+   "num": 29,
+   "dir": "across",
+   "row": 7,
+   "col": 8,
+   "answer": "ELF",
+   "kind": "definition",
+   "clue": "Fairies that are somewhat mischievous"
+  },
+  {
+   "num": 32,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "URANUS",
+   "kind": "culture",
+   "clue": "Seventh planet from the Sun"
+  },
+  {
+   "num": 34,
+   "dir": "across",
+   "row": 8,
+   "col": 7,
+   "answer": "HAIL",
+   "kind": "news",
+   "clue": "___ Mary, 2026 Malayalam film",
+   "url": "https://en.wikipedia.org/wiki/Hail_Mary_(2026_film)"
+  },
+  {
+   "num": 35,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "LOTUS",
+   "kind": "culture",
+   "clue": "HBO satire set at luxury hotels, The White ___"
+  },
+  {
+   "num": 36,
+   "dir": "across",
+   "row": 9,
+   "col": 7,
+   "answer": "ANKA",
+   "kind": "news",
+   "clue": "Paul ___, Canadian and American singer and actor (born 1941)",
+   "url": "https://en.wikipedia.org/wiki/Paul_Anka"
+  },
+  {
+   "num": 37,
+   "dir": "across",
+   "row": 10,
+   "col": 1,
+   "answer": "RENT",
+   "kind": "synonym",
+   "clue": "Synonym of \"lease\""
+  },
+  {
+   "num": 38,
+   "dir": "across",
+   "row": 10,
+   "col": 7,
+   "answer": "MEET",
+   "kind": "definition",
+   "clue": "To get together socially or for a specific purpose"
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 0,
+   "answer": "ASAP",
+   "kind": "grammar",
+   "clue": "\"Urgently\", in an office email"
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "LIFE",
+   "kind": "news",
+   "clue": "It's a Wonderful ___, 1946 American film directed by Frank Capra",
+   "url": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life"
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "PRATT",
+   "kind": "news",
+   "clue": "Lox ___, English actor (born 2011)",
+   "url": "https://en.wikipedia.org/wiki/Lox_Pratt"
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 3,
+   "answer": "SIR",
+   "kind": "definition",
+   "clue": "Term of address for a man"
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 6,
+   "answer": "AWOL",
+   "kind": "phrase",
+   "clue": "\"The soldier was ___ for almost a week\""
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 7,
+   "answer": "ROT",
+   "kind": "synonym",
+   "clue": "Synonym of \"breakdown\""
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "MOTTO",
+   "kind": "definition",
+   "clue": "Favorite saying of a sect or political group"
+  },
+  {
+   "num": 8,
+   "dir": "down",
+   "row": 0,
+   "col": 9,
+   "answer": "SLEEP",
+   "kind": "opposite",
+   "clue": "Opposite of \"wake\""
+  },
+  {
+   "num": 11,
+   "dir": "down",
+   "row": 1,
+   "col": 10,
+   "answer": "FREE",
+   "kind": "phrase",
+   "clue": "\"Feel ___ to stay as long as you wish\""
+  },
+  {
+   "num": 13,
+   "dir": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "PLEASES",
+   "kind": "verb",
+   "clue": "He, she or it ___ (please)"
+  },
+  {
+   "num": 15,
+   "dir": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "ALE",
+   "kind": "definition",
+   "clue": "General name for beer made with a top fermenting yeast"
+  },
+  {
+   "num": 18,
+   "dir": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "APT",
+   "kind": "synonym",
+   "clue": "Synonym of \"given\""
+  },
+  {
+   "num": 19,
+   "dir": "down",
+   "row": 4,
+   "col": 7,
+   "answer": "RYE",
+   "kind": "definition",
+   "clue": "Seed of the cereal grass"
+  },
+  {
+   "num": 21,
+   "dir": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "KEN",
+   "kind": "culture",
+   "clue": "Barbie's boyfriend"
+  },
+  {
+   "num": 22,
+   "dir": "down",
+   "row": 6,
+   "col": 0,
+   "answer": "RAUL",
+   "kind": "news",
+   "clue": "___ Castro, First Secretary of the Communist Party of Cuba from 2011 to 2021",
+   "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+  },
+  {
+   "num": 23,
+   "dir": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "ERROR",
+   "kind": "definition",
+   "clue": "Inadvertent incorrectness"
+  },
+  {
+   "num": 24,
+   "dir": "down",
+   "row": 6,
+   "col": 2,
+   "answer": "STATE",
+   "kind": "synonym",
+   "clue": "Say or tell"
+  },
+  {
+   "num": 26,
+   "dir": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "KEANE",
+   "kind": "culture",
+   "clue": "Somewhere Only We Know band"
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 7,
+   "col": 4,
+   "answer": "MUST",
+   "kind": "grammar",
+   "clue": "Modal verb of obligation"
+  },
+  {
+   "num": 30,
+   "dir": "down",
+   "row": 7,
+   "col": 9,
+   "answer": "LIKE",
+   "kind": "opposite",
+   "clue": "Opposite of \"dislike\""
+  },
+  {
+   "num": 31,
+   "dir": "down",
+   "row": 7,
+   "col": 10,
+   "answer": "FLAT",
+   "kind": "phrase",
+   "clue": "\"Skirts sewn with fine ___ seams\""
+  },
+  {
+   "num": 33,
+   "dir": "down",
+   "row": 8,
+   "col": 3,
+   "answer": "NUN",
+   "kind": "definition",
+   "clue": "Woman religious"
+  },
+  {
+   "num": 34,
+   "dir": "down",
+   "row": 8,
+   "col": 7,
+   "answer": "HAM",
+   "kind": "definition",
+   "clue": "Meat cut from the thigh of a hog"
+  }
+ ]
+}
