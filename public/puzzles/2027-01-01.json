@@ -1,0 +1,404 @@
+{
+ "date": "2027-01-01",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 0,
+   "answer": "BUD",
+   "kind": "definition",
+   "clue": "Swelling on a plant stem consisting of overlapping immature leaves or petals"
+  },
+  {
+   "num": 4,
+   "dir": "across",
+   "row": 0,
+   "col": 6,
+   "answer": "CHER",
+   "kind": "culture",
+   "clue": "Believe singer"
+  },
+  {
+   "num": 8,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "AREA",
+   "kind": "phrase",
+   "clue": "\"It was a mountainous ___\""
+  },
+  {
+   "num": 10,
+   "dir": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "RAZOR",
+   "kind": "definition",
+   "clue": "Edge tool used in shaving"
+  },
+  {
+   "num": 12,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "SINK",
+   "kind": "definition",
+   "clue": "To fall or descend to a lower place or level"
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "TYRION",
+   "kind": "culture",
+   "clue": "Peter Dinklage's role in Game of Thrones"
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 3,
+   "col": 0,
+   "answer": "INVADE",
+   "kind": "definition",
+   "clue": "To intrude upon, infringe, encroach on, violate"
+  },
+  {
+   "num": 16,
+   "dir": "across",
+   "row": 3,
+   "col": 7,
+   "answer": "DOTA",
+   "kind": "culture",
+   "clue": "Valve's rival to League of Legends"
+  },
+  {
+   "num": 17,
+   "dir": "across",
+   "row": 4,
+   "col": 0,
+   "answer": "SEE",
+   "kind": "definition",
+   "clue": "To perceive by sight or have the power to perceive by sight"
+  },
+  {
+   "num": 18,
+   "dir": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "IDLE",
+   "kind": "opposite",
+   "clue": "Opposite of \"run\""
+  },
+  {
+   "num": 20,
+   "dir": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "RID",
+   "kind": "phrase",
+   "clue": "\"___ the house of pests\""
+  },
+  {
+   "num": 22,
+   "dir": "across",
+   "row": 5,
+   "col": 6,
+   "answer": "ARM",
+   "kind": "definition",
+   "clue": "Human limb"
+  },
+  {
+   "num": 24,
+   "dir": "across",
+   "row": 6,
+   "col": 3,
+   "answer": "ROAR",
+   "kind": "synonym",
+   "clue": "Boom or thunder"
+  },
+  {
+   "num": 26,
+   "dir": "across",
+   "row": 6,
+   "col": 8,
+   "answer": "ISS",
+   "kind": "culture",
+   "clue": "Space station in Earth orbit (abbr.)"
+  },
+  {
+   "num": 29,
+   "dir": "across",
+   "row": 7,
+   "col": 0,
+   "answer": "ABBA",
+   "kind": "culture",
+   "clue": "Dancing Queen group"
+  },
+  {
+   "num": 32,
+   "dir": "across",
+   "row": 7,
+   "col": 5,
+   "answer": "GANDHI",
+   "kind": "culture",
+   "clue": "Leader of India's non-violent independence movement"
+  },
+  {
+   "num": 34,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "LOUNGE",
+   "kind": "definition",
+   "clue": "To sit or recline comfortably"
+  },
+  {
+   "num": 36,
+   "dir": "across",
+   "row": 8,
+   "col": 7,
+   "answer": "ODIN",
+   "kind": "culture",
+   "clue": "Father of Thor"
+  },
+  {
+   "num": 37,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "LORDE",
+   "kind": "culture",
+   "clue": "Royals singer from New Zealand"
+  },
+  {
+   "num": 38,
+   "dir": "across",
+   "row": 9,
+   "col": 7,
+   "answer": "WANG",
+   "kind": "news",
+   "clue": "Alexandr ___, American entrepreneur (born 1997)",
+   "url": "https://en.wikipedia.org/wiki/Alexandr_Wang"
+  },
+  {
+   "num": 39,
+   "dir": "across",
+   "row": 10,
+   "col": 1,
+   "answer": "TRUE",
+   "kind": "opposite",
+   "clue": "Opposite of \"false\""
+  },
+  {
+   "num": 40,
+   "dir": "across",
+   "row": 10,
+   "col": 8,
+   "answer": "YES",
+   "kind": "phrase",
+   "clue": "\"I was hoping for a ___\""
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 0,
+   "answer": "BASIS",
+   "kind": "synonym",
+   "clue": "Synonym of \"ground\""
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "URINE",
+   "kind": "phrase",
+   "clue": "\"There was blood in his ___\""
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "DENVER",
+   "kind": "culture",
+   "clue": "Capital of Colorado"
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 6,
+   "answer": "CRY",
+   "kind": "synonym",
+   "clue": "Call or yell"
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 7,
+   "answer": "HARDER",
+   "kind": "grammar",
+   "clue": "Comparative of \"hard\""
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "EZIO",
+   "kind": "culture",
+   "clue": "Assassin's Creed II hero from Florence"
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 0,
+   "col": 9,
+   "answer": "ROOT",
+   "kind": "definition",
+   "clue": "Usually underground organ that lacks buds or leaves or nodes"
+  },
+  {
+   "num": 9,
+   "dir": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "AKA",
+   "kind": "grammar",
+   "clue": "\"Also known as\" (abbr.)"
+  },
+  {
+   "num": 11,
+   "dir": "down",
+   "row": 1,
+   "col": 10,
+   "answer": "RNA",
+   "kind": "culture",
+   "clue": "Molecule used in some Covid vaccines, with an \"m\""
+  },
+  {
+   "num": 13,
+   "dir": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "TED",
+   "kind": "culture",
+   "clue": "How I Met Your Mother's narrator"
+  },
+  {
+   "num": 15,
+   "dir": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "DIDO",
+   "kind": "culture",
+   "clue": "White Flag singer"
+  },
+  {
+   "num": 19,
+   "dir": "down",
+   "row": 4,
+   "col": 6,
+   "answer": "LARA",
+   "kind": "culture",
+   "clue": "Tomb Raider heroine ___ Croft"
+  },
+  {
+   "num": 21,
+   "dir": "down",
+   "row": 5,
+   "col": 3,
+   "answer": "IRANDU",
+   "kind": "news",
+   "clue": "___ Vaanam, 2026 Indian film",
+   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+  },
+  {
+   "num": 23,
+   "dir": "down",
+   "row": 5,
+   "col": 8,
+   "answer": "MIDDAY",
+   "kind": "synonym",
+   "clue": "Synonym of \"noon\""
+  },
+  {
+   "num": 25,
+   "dir": "down",
+   "row": 6,
+   "col": 5,
+   "answer": "AGE",
+   "kind": "definition",
+   "clue": "Era of history having some distinctive feature"
+  },
+  {
+   "num": 27,
+   "dir": "down",
+   "row": 6,
+   "col": 9,
+   "answer": "SHINE",
+   "kind": "synonym",
+   "clue": "Synonym of \"reflect\""
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 6,
+   "col": 10,
+   "answer": "SINGS",
+   "kind": "verb",
+   "clue": "\"My brother ___ very well\" (sing)"
+  },
+  {
+   "num": 29,
+   "dir": "down",
+   "row": 7,
+   "col": 0,
+   "answer": "ALL",
+   "kind": "opposite",
+   "clue": "Opposite of \"no\""
+  },
+  {
+   "num": 30,
+   "dir": "down",
+   "row": 7,
+   "col": 1,
+   "answer": "BOOT",
+   "kind": "definition",
+   "clue": "Footwear that covers the whole foot and lower leg"
+  },
+  {
+   "num": 31,
+   "dir": "down",
+   "row": 7,
+   "col": 2,
+   "answer": "BURR",
+   "kind": "definition",
+   "clue": "Rough projection left on a workpiece after drilling or cutting"
+  },
+  {
+   "num": 33,
+   "dir": "down",
+   "row": 7,
+   "col": 7,
+   "answer": "NOW",
+   "kind": "phrase",
+   "clue": "\"The ship is ___ listing to port\""
+  },
+  {
+   "num": 35,
+   "dir": "down",
+   "row": 8,
+   "col": 4,
+   "answer": "GEE",
+   "kind": "definition",
+   "clue": "Unit of force equal to the force exerted by gravity"
+  }
+ ]
+}
