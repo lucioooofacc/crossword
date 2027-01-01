@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eleven, a daily crossword in English</title>
 <meta name="description" content="A new 11×11 crossword every day: current affairs, dictionary definitions, verb forms and general knowledge.">
-<meta name="theme-color" content="#1b2f6b">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,17 +15,16 @@
 <body>
 <header class="top">
   <h1>Eleven</h1>
-  <button id="open-archive" class="date" aria-haspopup="dialog"><span id="date">Loading</span></button>
-  <div class="tools">
-    <button id="timer" class="timer" aria-label="Pause timer">0:00</button>
-    <details class="menu" id="check"><summary>Check</summary><div>
-      <button data-check="letter">Letter</button><button data-check="word">Word</button><button data-check="grid">Grid</button></div></details>
-    <details class="menu" id="reveal"><summary>Reveal</summary><div>
-      <button data-reveal="letter">Letter</button><button data-reveal="word">Word</button><button data-reveal="grid">Grid</button></div></details>
-    <button id="clear">Clear</button>
-    <button id="open-stats" aria-haspopup="dialog">Stats</button>
-    <button id="open-account" aria-haspopup="dialog" hidden>Log in</button>
-  </div>
+  <button id="timer" class="timer" aria-label="Pause timer">0:00</button>
+  <button id="open-stats" aria-haspopup="dialog" aria-label="Stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Stats</span></button>
+  <button id="open-archive" class="date" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.5h16M8 3v4M16 3v4"/></svg><span id="date">Loading</span></button>
+  <button id="open-settings" aria-haspopup="dialog" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h9M18 7h3M3 17h3M12 17h9"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="17" r="3"/></svg></button>
+  <details class="menu" id="help"><summary aria-label="Check or reveal" title="Check or reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></summary><div>
+    <p>Check</p><button data-check="letter">Check letter</button><button data-check="word">Check word</button><button data-check="grid">Check grid</button>
+    <p>Reveal</p><button data-reveal="letter">Reveal letter</button><button data-reveal="word">Reveal word</button><button data-reveal="grid">Reveal grid</button></div></details>
+  <details class="menu" id="extra"><summary aria-label="More" title="More"><svg viewBox="0 0 24 24" class="dots" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></summary><div>
+    <button id="undo">Undo last letter</button><button id="clear">Clear grid</button></div></details>
+  <button id="open-account" aria-haspopup="dialog" hidden>Log in</button>
 </header>
 
 <main>
@@ -36,7 +35,7 @@
       <button id="next" aria-label="Next clue"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button>
     </div>
     <div id="grid" class="grid" role="grid" aria-label="Crossword grid" tabindex="0"></div>
-    <p class="hint">Click a square twice, or press space, to change direction. Tab moves to the next clue.</p>
+    <p class="hint">Click a square twice, or press space, to change direction. Tab moves to the next clue. Ctrl+Z undoes a letter.</p>
     <div id="keys" class="keys" aria-label="Keyboard"></div>
   </section>
   <section class="clues"><h2>Across</h2><ol id="across"></ol></section>
@@ -46,19 +45,33 @@
 <footer>Clues use text from <a href="https://en.wikipedia.org">Wikipedia</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) and Princeton <a href="https://wordnet.princeton.edu">WordNet</a>.</footer>
 
 <dialog id="archive" aria-labelledby="archive-title">
+  <form method="dialog" class="x"><button aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></form>
   <h2 id="archive-title">Past puzzles</h2>
   <p id="streak"></p>
   <ul id="days"></ul>
-  <form method="dialog"><button>Close</button></form>
 </dialog>
-<dialog id="done" aria-labelledby="done-title">
+<dialog id="ready" class="card" aria-labelledby="ready-title">
+  <h2 id="ready-title">Eleven</h2>
+  <p id="ready-date"></p>
+  <p class="ask">Ready for the challenge?</p>
+  <form method="dialog"><button autofocus>Play</button></form>
+</dialog>
+<dialog id="settings" aria-labelledby="settings-title">
+  <form method="dialog" class="x"><button aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></form>
+  <h2 id="settings-title">Settings</h2>
+  <label class="opt"><input type="checkbox" data-pref="strike">Cross out solved clues</label>
+  <label class="opt"><input type="checkbox" data-pref="jump">Jump to the next clue when a word is full</label>
+  <label class="opt"><input type="checkbox" data-pref="pop">Show points as you score them</label>
+</dialog>
+<dialog id="done" class="card" aria-labelledby="done-title">
   <h2 id="done-title">Solved</h2>
   <p id="result"></p>
   <dl id="points" class="points"></dl>
   <div id="readmore"></div>
-  <form method="dialog"><button>See the grid</button></form>
+  <div class="pills"><button type="button" id="again" class="main" autofocus>More puzzles</button><form method="dialog"><button class="plain">See the grid</button></form></div>
 </dialog>
 <dialog id="stats" class="wide" aria-labelledby="stats-title">
+  <form method="dialog" class="x"><button aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></form>
   <div class="month">
     <h2 id="stats-title">Stats</h2>
     <button id="month-prev" aria-label="Previous month"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
@@ -79,14 +92,14 @@
     <li>100 more if you solve the puzzle on its own day.</li>
     <li>Minus 10 for each wrong letter that Check finds.</li>
     <li>Only the first time you solve each puzzle counts.</li></ul></details>
-  <form method="dialog"><button>Close</button></form>
 </dialog>
 <dialog id="account" aria-labelledby="account-title">
+  <form method="dialog" class="x"><button aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></form>
   <h2 id="account-title">Log in</h2>
   <form id="login">
     <p id="account-why">Your puzzles, times and points are saved to your account, on any device.</p>
     <label id="name-row" hidden>Name shown in the ranking<input id="name" autocomplete="nickname" minlength="2" maxlength="20"></label>
-    <label>Email<input id="email" type="email" autocomplete="email" required></label>
+    <label>Email<input id="email" type="email" autocomplete="email" required autofocus></label>
     <label>Password<input id="password" type="password" autocomplete="current-password" minlength="6" required></label>
     <p id="account-msg" role="status"></p>
     <button id="submit" class="main">Log in</button>
@@ -94,7 +107,6 @@
     <button type="button" id="forgot" class="link">Forgot your password?</button>
   </form>
   <div id="logged" hidden><p id="who"></p><p id="sync" role="status"></p><button type="button" id="logout" class="main">Log out</button></div>
-  <form method="dialog"><button class="link">Close</button></form>
 </dialog>
 <script type="module" src="app.js"></script>
 </body>

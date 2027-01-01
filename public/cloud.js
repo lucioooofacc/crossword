@@ -89,7 +89,8 @@ async function entered(u) {
   await flush();
 }
 
-const say = (t) => { $(me ? '#sync' : '#account-msg').textContent = t; };
+const msg = (t, ok = false) => { const p = $('#account-msg'); p.textContent = t; p.classList.toggle('ok', ok); };
+const say = (t) => { if (me) $('#sync').textContent = t; else msg(t); };
 const ERR = {
   'auth/invalid-credential': 'The email or password is not right.', 'auth/wrong-password': 'The email or password is not right.', 'auth/user-not-found': 'The email or password is not right.',
   'auth/email-already-in-use': 'That email already has an account. Log in instead.', 'auth/invalid-email': 'That email address is not complete.',
@@ -110,32 +111,34 @@ function paint() {
 export async function init(onChange) {
   if (!enabled) return;
   reload = onChange;
+  // ocupa su lugar desde el principio, para que la barra no se corra cuando carga Firebase
+  const open = $('#open-account'); open.hidden = false; open.style.visibility = 'hidden';
   try {
     let app;
     [app, A, F] = await Promise.all(['app', 'auth', 'firestore-lite'].map((m) => import(`${CDN}firebase-${m}.js`)));
     const a = app.initializeApp(config);
     auth = A.getAuth(a); db = F.getFirestore(a);
     if (config.emulator) { A.connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true }); F.connectFirestoreEmulator(db, '127.0.0.1', 8080); }
-  } catch (e) { console.error(e); return; }
-  $('#open-account').hidden = false; paint();
-  $('#open-account').onclick = () => { $('#account-msg').textContent = ''; $('#account').showModal(); };
-  $('#mode').onclick = () => { signup = !signup; $('#account-msg').textContent = ''; paint(); };
+  } catch (e) { console.error(e); open.hidden = true; return; }
+  open.style.visibility = ''; paint();
+  $('#open-account').onclick = () => { msg(''); $('#account').showModal(); };
+  $('#mode').onclick = () => { signup = !signup; msg(''); paint(); };
   $('#login').onsubmit = async (ev) => {
     ev.preventDefault();
     const email = $('#email').value.trim(), pass = $('#password').value, name = $('#name').value.trim();
     if (signup && name.length < 2) { say('Choose a name with at least 2 letters.'); return; }
-    $('#submit').disabled = true; $('#account-msg').textContent = '';
+    $('#submit').disabled = true; msg('');
     try {
       if (signup) { pendingName = name; const { user: u } = await A.createUserWithEmailAndPassword(auth, email, pass); await A.updateProfile(u, { displayName: name }); pendingName = ''; await entered(u); }
       else await A.signInWithEmailAndPassword(auth, email, pass);
       $('#password').value = ''; $('#account').close();
-    } catch (e) { pendingName = ''; $('#account-msg').textContent = ERR[e.code] ?? 'That did not work. Try again in a moment.'; if (!ERR[e.code]) console.error(e); }
+    } catch (e) { pendingName = ''; msg(ERR[e.code] ?? 'That did not work. Try again in a moment.'); if (!ERR[e.code]) console.error(e); }
     $('#submit').disabled = false;
   };
   $('#forgot').onclick = async () => {
     const email = $('#email').value.trim();
-    if (!email) { $('#account-msg').textContent = 'Write your email above first.'; return; }
-    try { await A.sendPasswordResetEmail(auth, email); $('#account-msg').textContent = 'If that email has an account, a link to change the password is on its way.'; } catch (e) { $('#account-msg').textContent = ERR[e.code] ?? 'The email was not sent. Try again in a moment.'; }
+    if (!email) { msg('Write your email above first.'); return; }
+    try { await A.sendPasswordResetEmail(auth, email); msg('If that email has an account, a link to change the password is on its way.', true); } catch (e) { msg(ERR[e.code] ?? 'The email was not sent. Try again in a moment.'); }
   };
   $('#logout').onclick = async () => { await flush(); await A.signOut(auth); $('#account').close(); };
   A.onAuthStateChanged(auth, (u) => { if (pendingName || (u && u.uid === me?.uid) || (!u && !me)) return; entered(u); });
