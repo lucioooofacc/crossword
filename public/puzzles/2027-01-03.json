@@ -1,0 +1,425 @@
+{
+ "date": "2027-01-03",
+ "size": 11,
+ "entries": [
+  {
+   "num": 1,
+   "dir": "across",
+   "row": 0,
+   "col": 0,
+   "answer": "GTA",
+   "kind": "culture",
+   "clue": "Series with San Andreas and Vice City (abbr.)"
+  },
+  {
+   "num": 4,
+   "dir": "across",
+   "row": 0,
+   "col": 7,
+   "answer": "SHOW",
+   "kind": "definition",
+   "clue": "To give an exhibition of to an interested audience"
+  },
+  {
+   "num": 8,
+   "dir": "across",
+   "row": 1,
+   "col": 0,
+   "answer": "PEPPA",
+   "kind": "culture",
+   "clue": "Cartoon pig with a brother called George"
+  },
+  {
+   "num": 11,
+   "dir": "across",
+   "row": 1,
+   "col": 6,
+   "answer": "STONE",
+   "kind": "phrase",
+   "clue": "\"He wanted a special ___ to mark the site\""
+  },
+  {
+   "num": 12,
+   "dir": "across",
+   "row": 2,
+   "col": 0,
+   "answer": "SATIN",
+   "kind": "definition",
+   "clue": "Smooth fabric of silk or rayon"
+  },
+  {
+   "num": 13,
+   "dir": "across",
+   "row": 2,
+   "col": 6,
+   "answer": "HATED",
+   "kind": "verb",
+   "clue": "Past tense of \"hate\""
+  },
+  {
+   "num": 14,
+   "dir": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "EGGERS",
+   "kind": "news",
+   "clue": "Robert ___, American filmmaker (born 1983)",
+   "url": "https://en.wikipedia.org/wiki/Robert_Eggers"
+  },
+  {
+   "num": 16,
+   "dir": "across",
+   "row": 4,
+   "col": 0,
+   "answer": "LESSER",
+   "kind": "opposite",
+   "clue": "Opposite of \"greater\""
+  },
+  {
+   "num": 19,
+   "dir": "across",
+   "row": 4,
+   "col": 8,
+   "answer": "HAT",
+   "kind": "synonym",
+   "clue": "Synonym of \"lid\""
+  },
+  {
+   "num": 22,
+   "dir": "across",
+   "row": 5,
+   "col": 0,
+   "answer": "AGE",
+   "kind": "phrase",
+   "clue": "\"We live in a litigious ___\""
+  },
+  {
+   "num": 23,
+   "dir": "across",
+   "row": 5,
+   "col": 4,
+   "answer": "LED",
+   "kind": "verb",
+   "clue": "Past tense and participle of \"lead\""
+  },
+  {
+   "num": 25,
+   "dir": "across",
+   "row": 5,
+   "col": 8,
+   "answer": "OWE",
+   "kind": "definition",
+   "clue": "To be indebted to, in an abstract or intellectual sense"
+  },
+  {
+   "num": 26,
+   "dir": "across",
+   "row": 6,
+   "col": 0,
+   "answer": "WON",
+   "kind": "culture",
+   "clue": "Currency of South Korea"
+  },
+  {
+   "num": 27,
+   "dir": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "TASTED",
+   "kind": "verb",
+   "clue": "Past tense of \"taste\""
+  },
+  {
+   "num": 29,
+   "dir": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "SALARY",
+   "kind": "synonym",
+   "clue": "Wage or pay"
+  },
+  {
+   "num": 32,
+   "dir": "across",
+   "row": 8,
+   "col": 0,
+   "answer": "CHINA",
+   "kind": "culture",
+   "clue": "Country with a famous Great Wall"
+  },
+  {
+   "num": 34,
+   "dir": "across",
+   "row": 8,
+   "col": 6,
+   "answer": "INTEL",
+   "kind": "culture",
+   "clue": "Chip maker of the Pentium"
+  },
+  {
+   "num": 38,
+   "dir": "across",
+   "row": 9,
+   "col": 0,
+   "answer": "HANDY",
+   "kind": "phrase",
+   "clue": "\"Found a ___ spot for the can opener\""
+  },
+  {
+   "num": 39,
+   "dir": "across",
+   "row": 9,
+   "col": 6,
+   "answer": "NERVE",
+   "kind": "definition",
+   "clue": "Courage to carry on"
+  },
+  {
+   "num": 40,
+   "dir": "across",
+   "row": 10,
+   "col": 0,
+   "answer": "EDGY",
+   "kind": "definition",
+   "clue": "Being in a tense state"
+  },
+  {
+   "num": 41,
+   "dir": "across",
+   "row": 10,
+   "col": 8,
+   "answer": "YET",
+   "kind": "grammar",
+   "clue": "\"Have you finished ___?\""
+  },
+  {
+   "num": 1,
+   "dir": "down",
+   "row": 0,
+   "col": 0,
+   "answer": "GPS",
+   "kind": "culture",
+   "clue": "Navigation system in your phone (abbr.)"
+  },
+  {
+   "num": 2,
+   "dir": "down",
+   "row": 0,
+   "col": 1,
+   "answer": "TEA",
+   "kind": "phrase",
+   "clue": "\"Iced ___ is a cooling drink\""
+  },
+  {
+   "num": 3,
+   "dir": "down",
+   "row": 0,
+   "col": 2,
+   "answer": "APT",
+   "kind": "definition",
+   "clue": "Naturally disposed toward"
+  },
+  {
+   "num": 4,
+   "dir": "down",
+   "row": 0,
+   "col": 7,
+   "answer": "STAR",
+   "kind": "news",
+   "clue": "Mazzy ___, American alternative rock band",
+   "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
+  },
+  {
+   "num": 5,
+   "dir": "down",
+   "row": 0,
+   "col": 8,
+   "answer": "HOTSHOT",
+   "kind": "definition",
+   "clue": "Someone who is dazzlingly skilled in any field"
+  },
+  {
+   "num": 6,
+   "dir": "down",
+   "row": 0,
+   "col": 9,
+   "answer": "ONE",
+   "kind": "definition",
+   "clue": "Used of a single unit or thing"
+  },
+  {
+   "num": 7,
+   "dir": "down",
+   "row": 0,
+   "col": 10,
+   "answer": "WED",
+   "kind": "definition",
+   "clue": "To take in marriage"
+  },
+  {
+   "num": 9,
+   "dir": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "PIES",
+   "kind": "plural",
+   "clue": "Dish baked in pastry-lined pan often with a pastry top (plural)"
+  },
+  {
+   "num": 10,
+   "dir": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "ANGEL",
+   "kind": "definition",
+   "clue": "Spiritual being attendant upon God"
+  },
+  {
+   "num": 11,
+   "dir": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "SHE",
+   "kind": "grammar",
+   "clue": "Subject pronoun for a woman"
+  },
+  {
+   "num": 15,
+   "dir": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "GRETA",
+   "kind": "culture",
+   "clue": "Climate activist ___ Thunberg"
+  },
+  {
+   "num": 16,
+   "dir": "down",
+   "row": 4,
+   "col": 0,
+   "answer": "LAW",
+   "kind": "phrase",
+   "clue": "\"Civilization presupposes respect for the ___\""
+  },
+  {
+   "num": 17,
+   "dir": "down",
+   "row": 4,
+   "col": 1,
+   "answer": "EGO",
+   "kind": "definition",
+   "clue": "Inflated feeling of pride in your superiority to others"
+  },
+  {
+   "num": 18,
+   "dir": "down",
+   "row": 4,
+   "col": 2,
+   "answer": "SENSING",
+   "kind": "definition",
+   "clue": "Perception that something has occurred or some state exists"
+  },
+  {
+   "num": 20,
+   "dir": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "AWE",
+   "kind": "definition",
+   "clue": "Overwhelming feeling of wonder or admiration"
+  },
+  {
+   "num": 21,
+   "dir": "down",
+   "row": 4,
+   "col": 10,
+   "answer": "TED",
+   "kind": "culture",
+   "clue": "How I Met Your Mother's narrator"
+  },
+  {
+   "num": 24,
+   "dir": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "DARIN",
+   "kind": "culture",
+   "clue": "El secreto de sus ojos actor Ricardo"
+  },
+  {
+   "num": 28,
+   "dir": "down",
+   "row": 6,
+   "col": 7,
+   "answer": "SYNE",
+   "kind": "news",
+   "clue": "Auld Lang ___, Robert Burns poem set to traditional melody",
+   "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+  },
+  {
+   "num": 30,
+   "dir": "down",
+   "row": 7,
+   "col": 3,
+   "answer": "ANDY",
+   "kind": "news",
+   "clue": "___ Cohen, American radio and television talk show host (born 1968)",
+   "url": "https://en.wikipedia.org/wiki/Andy_Cohen"
+  },
+  {
+   "num": 31,
+   "dir": "down",
+   "row": 7,
+   "col": 4,
+   "answer": "LAY",
+   "kind": "verb",
+   "clue": "Past tense of \"lie\""
+  },
+  {
+   "num": 32,
+   "dir": "down",
+   "row": 8,
+   "col": 0,
+   "answer": "CHE",
+   "kind": "news",
+   "clue": "___ Guevara, Argentine revolutionary (1928–1967)",
+   "url": "https://en.wikipedia.org/wiki/Che_Guevara"
+  },
+  {
+   "num": 33,
+   "dir": "down",
+   "row": 8,
+   "col": 1,
+   "answer": "HAD",
+   "kind": "verb",
+   "clue": "Past tense of \"have\""
+  },
+  {
+   "num": 35,
+   "dir": "down",
+   "row": 8,
+   "col": 8,
+   "answer": "TRY",
+   "kind": "synonym",
+   "clue": "Seek or attempt"
+  },
+  {
+   "num": 36,
+   "dir": "down",
+   "row": 8,
+   "col": 9,
+   "answer": "EVE",
+   "kind": "phrase",
+   "clue": "\"He always arrives on the ___ of her departure\""
+  },
+  {
+   "num": 37,
+   "dir": "down",
+   "row": 8,
+   "col": 10,
+   "answer": "LET",
+   "kind": "opposite",
+   "clue": "Opposite of \"prevent\""
+  }
+ ]
+}
